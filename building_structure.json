@@ -1,0 +1,2391 @@
+{
+    "items": [
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_014_switch",
+            "entity_name": "事務室202 照明2 スイッチ",
+            "point_id": "99c85b89-ddf3-42b7-a67f-876ee595c58f",
+            "parent_id": "bdea5bf9-abdb-4f0f-88e8-d2f2339ba1fd"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_024_temp",
+            "entity_name": "資料室205 温度センサー2 温度",
+            "point_id": "d5fe98af-d20c-41a9-a0f9-14fa1fdcf7b2",
+            "parent_id": "2cd7cd24-b4ec-4634-a069-67a01f94aad0"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_008_status",
+            "entity_name": "大会議室201 エアコン2 運転状態",
+            "point_id": "64f319b1-01aa-4823-b79b-aa1a54ad401b",
+            "parent_id": "d49e32c2-4dba-4e3b-9749-f2a8e708b2dd"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_016_status",
+            "entity_name": "大会議室201 温度センサー3 状態",
+            "point_id": "6364d341-be55-4e2b-86f7-e8ed97de9558",
+            "parent_id": "fd1000b3-0c2c-4eec-801e-a128fb3bae76"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_010_switch",
+            "entity_name": "大会議室201 照明1 スイッチ",
+            "point_id": "16443aa4-3df2-4586-a311-fbfdcfbc9f08",
+            "parent_id": "f810e571-834c-469e-a0cb-1397452f762c"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_015_setpoint_temp",
+            "entity_name": "会議室303 エアコン1 設定温度",
+            "point_id": "e32f7ae3-4dad-40a8-9bd9-c7dae5dbe800",
+            "parent_id": "57ce19af-73cc-4f3e-a7cc-c32b50bf72b6"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_004_status",
+            "entity_name": "サーバー室105 エアコン1 運転状態",
+            "point_id": "9998b89d-d3d1-450d-925d-69cec6e55c56",
+            "parent_id": "884e7a72-49bc-452e-a0bd-560e7f44f8bb"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_012_humidity",
+            "entity_name": "休憩室106 環境センサー1 湿度",
+            "point_id": "5a0f5c02-1ad1-45f6-9b77-7b8c5bba37a9",
+            "parent_id": "690a869a-e0d8-4c4c-b278-1ff71c5f045e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_014_temp",
+            "entity_name": "大会議室201 環境センサー1 温度",
+            "point_id": "1b3af221-0bc6-4064-b0c2-e4e4f41e62e2",
+            "parent_id": "4f3de287-ec68-4ad6-832e-d49b62d28f4b"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_001_power",
+            "entity_name": "会議室101 エアコン1 電源",
+            "point_id": "22be59f4-a375-43f1-acfb-d6e4a5da0a1b",
+            "parent_id": "b1b37ca9-5882-4b1c-a391-03e0562ccb91"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_006_status",
+            "entity_name": "受付103 環境センサー1 状態",
+            "point_id": "14523729-db82-4fa4-8e65-bb35a0a11f73",
+            "parent_id": "fb78ee02-18ac-4f88-81fa-64ec5e4a908c"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_018_status",
+            "entity_name": "事務室202 温度センサー2 状態",
+            "point_id": "c1ecf8e0-793a-4401-b09f-12bfb0324a13",
+            "parent_id": "570f4304-fb4c-4571-ae74-f94e22abfbb0"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_011_status",
+            "entity_name": "事務室203 エアコン1 運転状態",
+            "point_id": "601bed5c-1f8a-4443-8272-72ed1dc90e21",
+            "parent_id": "dc3dffab-1a6b-4c72-9606-2765c8c41ad0"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_002_temp",
+            "entity_name": "会議室101 温度センサー2 温度",
+            "point_id": "3d48e982-30d4-40cc-b7ee-b9d47162b179",
+            "parent_id": "487990f6-45ff-40a8-96f3-6090ec837b58"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_013_switch",
+            "entity_name": "事務室202 照明1 スイッチ",
+            "point_id": "404f9bdf-18d8-44f2-9a31-e06a54c2a68c",
+            "parent_id": "1f5e310f-888d-4fe6-a63f-d1f70440ad13"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_001_temp",
+            "entity_name": "会議室101 環境センサー1 温度",
+            "point_id": "3eb540af-dbf2-4eb9-be24-1d5483602450",
+            "parent_id": "e0bd83b0-0db8-4d28-a1e9-d9f61d4c0719"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_025_switch",
+            "entity_name": "会議室303 照明2 スイッチ",
+            "point_id": "7b300a55-b775-42f8-a30e-3bf9cc42ce7a",
+            "parent_id": "8d3d677d-11a5-4301-bd12-0333c2bbfa2e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_028_temp",
+            "entity_name": "会議室303 環境センサー1 温度",
+            "point_id": "af3b84b1-a7d4-41e8-aa98-de0f08ed5c0f",
+            "parent_id": "7b83a3ff-f537-4a79-aebc-e6db429782b5"
+        },
+        {
+            "component_type_id": "Space",
+            "entity_id": "room_202",
+            "entity_name": "事務室202",
+            "point_id": "817a4762-8844-4457-a0dc-4452c7f319dc",
+            "parent_id": "d76d620f-d07e-4d4f-8b79-6771ee021157"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_014_power",
+            "entity_name": "秘書室302 エアコン1 電源",
+            "point_id": "cc56149c-efbd-4a13-b0c5-2e7bcb666f5b",
+            "parent_id": "a19ea9f3-94e7-4986-97c1-ad2c668e1b63"
+        },
+        {
+            "component_type_id": "Space",
+            "entity_id": "room_205",
+            "entity_name": "資料室205",
+            "point_id": "9abda89b-407e-4dc2-9625-0ff11e969179",
+            "parent_id": "d76d620f-d07e-4d4f-8b79-6771ee021157"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_002_status",
+            "entity_name": "会議室101 照明2 点灯状態",
+            "point_id": "19bfcb3e-8856-430e-b647-86fce23c440d",
+            "parent_id": "478e8d06-a2aa-4eb3-812c-a038236acc85"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_003_status",
+            "entity_name": "事務室102 エアコン2 運転状態",
+            "point_id": "4b5a466b-db84-40b7-87fd-42fad3e45e01",
+            "parent_id": "68637b32-8a18-4bf3-a6c4-b621fceed912"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_012_status",
+            "entity_name": "応接室204 エアコン1 運転状態",
+            "point_id": "43b88274-3103-4d10-a467-f946dd335e99",
+            "parent_id": "7bd0e097-d47d-4a33-addb-0f3202e65919"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_008_status",
+            "entity_name": "サーバー室105 環境センサー1 状態",
+            "point_id": "ba31083f-9c13-4e99-b972-091ba91bf243",
+            "parent_id": "b10ccd99-b24f-4035-8690-aea16234517c"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_005_switch",
+            "entity_name": "事務室102 照明3 スイッチ",
+            "point_id": "68e855fb-d6dc-447c-b97c-50a0b318c78e",
+            "parent_id": "cb766d4d-0ac5-4e4f-ac36-1788e431037b"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_024_status",
+            "entity_name": "資料室205 温度センサー2 状態",
+            "point_id": "f8fa5133-5ebd-4339-ac39-e9a33def7bea",
+            "parent_id": "2cd7cd24-b4ec-4634-a069-67a01f94aad0"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_007_return_temp",
+            "entity_name": "大会議室201 エアコン1 吸込温度",
+            "point_id": "91dc19cd-3ad4-4f52-86c7-10dde94fbefa",
+            "parent_id": "8eba878e-1344-4715-9c19-479d2daf4344"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_012_temp",
+            "entity_name": "休憩室106 環境センサー1 温度",
+            "point_id": "a9e3705b-fafa-47e9-99e2-edce8a8e6fe2",
+            "parent_id": "690a869a-e0d8-4c4c-b278-1ff71c5f045e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_003_mode",
+            "entity_name": "事務室102 エアコン2 運転モード",
+            "point_id": "1620b850-7a05-4504-863f-b8525ed81b65",
+            "parent_id": "68637b32-8a18-4bf3-a6c4-b621fceed912"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_004_status",
+            "entity_name": "事務室102 環境センサー2 状態",
+            "point_id": "a9caf759-f6f1-44df-96b5-09c0453380cc",
+            "parent_id": "dae8a043-8016-4620-ad37-60eaf9228009"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_008_temp",
+            "entity_name": "サーバー室105 環境センサー1 温度",
+            "point_id": "92899bd3-44b1-4210-ac65-7b839ec452c9",
+            "parent_id": "b10ccd99-b24f-4035-8690-aea16234517c"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_001_status",
+            "entity_name": "会議室101 環境センサー1 状態",
+            "point_id": "6dcf5f3b-6c6b-494e-b5c3-a6fbc76a3036",
+            "parent_id": "e0bd83b0-0db8-4d28-a1e9-d9f61d4c0719"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_024_dimmer",
+            "entity_name": "会議室303 照明1 調光レベル",
+            "point_id": "97968437-0926-4064-99d1-b7e574aca67d",
+            "parent_id": "c6cb9b3e-0097-470c-b7a4-0895908da2f0"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_012_status",
+            "entity_name": "大会議室201 照明3 点灯状態",
+            "point_id": "a1dba23c-2e35-4075-94f4-f88b538cf4ea",
+            "parent_id": "efaee608-cc11-4ec7-b683-400f0f8c4a14"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_005_setpoint_temp",
+            "entity_name": "サーバー室105 エアコン2 設定温度",
+            "point_id": "b1ba1949-c8d4-4ddd-9fc1-c5ef48228fab",
+            "parent_id": "2b7976b3-ae2e-4b3f-8866-88882c44a8a4"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_013_setpoint_temp",
+            "entity_name": "役員室301 エアコン1 設定温度",
+            "point_id": "1b8a7cb9-d894-4055-827a-43cd4498a922",
+            "parent_id": "048a994b-c62a-4de6-bb07-0a3571081f28"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_006_co2",
+            "entity_name": "受付103 環境センサー1 CO2濃度",
+            "point_id": "ba78e093-246f-4545-98cc-52b03021d002",
+            "parent_id": "fb78ee02-18ac-4f88-81fa-64ec5e4a908c"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_011_temp",
+            "entity_name": "サーバー室105 温度センサー4 温度",
+            "point_id": "0fcb1c9e-78af-416d-9f21-8b32dd5a858d",
+            "parent_id": "1e15b460-6339-45ab-bbbd-a5c9b65d5117"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_002_return_temp",
+            "entity_name": "事務室102 エアコン1 吸込温度",
+            "point_id": "3c44dcad-d739-412c-80d5-a71f1cc1a11f",
+            "parent_id": "66cf0e02-7a7e-4d3d-83cd-eca8973ae81e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_001_setpoint_temp",
+            "entity_name": "会議室101 エアコン1 設定温度",
+            "point_id": "4cffb27a-a91d-45c7-8b3c-394a04ca5a6d",
+            "parent_id": "b1b37ca9-5882-4b1c-a391-03e0562ccb91"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_004_mode",
+            "entity_name": "サーバー室105 エアコン1 運転モード",
+            "point_id": "6c03d747-a1fb-43a4-b6a6-6950b1e4f020",
+            "parent_id": "884e7a72-49bc-452e-a0bd-560e7f44f8bb"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_017_switch",
+            "entity_name": "応接室204 ダウンライト1 スイッチ",
+            "point_id": "3a63c17c-74aa-4b38-92c8-a6385d85ecc9",
+            "parent_id": "2432315a-c47b-441b-9c6a-a01917fae4a6"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_011_dimmer",
+            "entity_name": "大会議室201 照明2 調光レベル",
+            "point_id": "0b9c8e4b-34bf-45de-9c0f-4e10d7e00a82",
+            "parent_id": "de503bd4-e62f-4d79-bed0-c661df551b56"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_003_dimmer",
+            "entity_name": "事務室102 照明1 調光レベル",
+            "point_id": "7e1e9382-3dfc-4ceb-8a1b-309d8de841fe",
+            "parent_id": "995c6f56-60fa-413e-a065-1efcc5973a69"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_013_return_temp",
+            "entity_name": "役員室301 エアコン1 吸込温度",
+            "point_id": "c224065d-f0a2-495c-984d-4d5b3d607963",
+            "parent_id": "048a994b-c62a-4de6-bb07-0a3571081f28"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_009_status",
+            "entity_name": "休憩室106 照明1 点灯状態",
+            "point_id": "4f32da6c-7ced-4584-b1e2-1566d2d88330",
+            "parent_id": "f94ede9d-42e5-4fd3-8969-1de5323de341"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_032_status",
+            "entity_name": "ラウンジ304 温度センサー3 状態",
+            "point_id": "7336c786-c98d-4b57-8f0e-bdc9f1925595",
+            "parent_id": "f2eb5199-ccd3-4794-af1d-89e51102e347"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_009_return_temp",
+            "entity_name": "大会議室201 エアコン3 吸込温度",
+            "point_id": "ded51b57-f167-4cfc-9e88-a9398e2f1a95",
+            "parent_id": "6647a38d-72e9-4e93-a5e9-2c20151f86a2"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_016_dimmer",
+            "entity_name": "事務室203 照明2 調光レベル",
+            "point_id": "92484ff9-bf3c-44d2-8795-e7634a15042f",
+            "parent_id": "e6492164-c8c8-4735-a3ee-f17de98dac57"
+        },
+        {
+            "component_type_id": "Space",
+            "entity_id": "room_204",
+            "entity_name": "応接室204",
+            "point_id": "04427411-daf9-41de-8f83-8c9f1e351277",
+            "parent_id": "d76d620f-d07e-4d4f-8b79-6771ee021157"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_028_status",
+            "entity_name": "会議室303 環境センサー1 状態",
+            "point_id": "b52a6a55-749e-45f0-b5ba-8cc6584016fb",
+            "parent_id": "7b83a3ff-f537-4a79-aebc-e6db429782b5"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_015_status",
+            "entity_name": "事務室203 照明1 点灯状態",
+            "point_id": "292ccf2f-61b6-48c4-816d-58d6f891ffc5",
+            "parent_id": "2d1df50f-7e04-41d2-8fbd-3a99f198da0f"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_005_power",
+            "entity_name": "サーバー室105 エアコン2 電源",
+            "point_id": "2496f06c-252f-4851-875f-69fd3dbeb393",
+            "parent_id": "2b7976b3-ae2e-4b3f-8866-88882c44a8a4"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_012_switch",
+            "entity_name": "大会議室201 照明3 スイッチ",
+            "point_id": "b0a231c1-e5fc-468b-8f09-1d562469dc3b",
+            "parent_id": "efaee608-cc11-4ec7-b683-400f0f8c4a14"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_006_power",
+            "entity_name": "休憩室106 エアコン1 電源",
+            "point_id": "1444a4cb-4706-4112-a803-a2d9382e291f",
+            "parent_id": "7abab55b-4cfa-41fb-984e-424361285cf4"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_015_co2",
+            "entity_name": "大会議室201 環境センサー2 CO2濃度",
+            "point_id": "37a3e0b3-4142-43d8-989c-4e89f7af434b",
+            "parent_id": "1829e394-77e8-41da-afcf-bde67a2e3323"
+        },
+        {
+            "component_type_id": "Space",
+            "entity_id": "room_304",
+            "entity_name": "ラウンジ304",
+            "point_id": "71c6e2d6-a89b-4ce7-9e63-503f0819f50a",
+            "parent_id": "563b9aa9-675e-439c-8cd0-ff2e07733d3e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_003_status",
+            "entity_name": "事務室102 照明1 点灯状態",
+            "point_id": "88936062-9e10-4d09-acaf-f0090a34015f",
+            "parent_id": "995c6f56-60fa-413e-a065-1efcc5973a69"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_007_status",
+            "entity_name": "大会議室201 エアコン1 運転状態",
+            "point_id": "586eac79-5060-483f-a09a-14baead0e228",
+            "parent_id": "8eba878e-1344-4715-9c19-479d2daf4344"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_030_humidity",
+            "entity_name": "ラウンジ304 環境センサー1 湿度",
+            "point_id": "3c97b796-60e6-4ab9-a81e-b44efe0547b0",
+            "parent_id": "91df9980-e971-47b9-8c60-2a7c88b541ee"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_024_status",
+            "entity_name": "会議室303 照明1 点灯状態",
+            "point_id": "bb6c92ba-0539-46ae-8960-7b6687c2d7c8",
+            "parent_id": "c6cb9b3e-0097-470c-b7a4-0895908da2f0"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_002_setpoint_temp",
+            "entity_name": "事務室102 エアコン1 設定温度",
+            "point_id": "97c2fb18-3256-4259-8fac-04e8c2f360bd",
+            "parent_id": "66cf0e02-7a7e-4d3d-83cd-eca8973ae81e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_005_status",
+            "entity_name": "事務室102 温度センサー3 状態",
+            "point_id": "94977752-13db-494f-b601-76e231bec3a5",
+            "parent_id": "fc96ae51-2ef6-4686-a45e-648da7ef14d7"
+        },
+        {
+            "component_type_id": "Space",
+            "entity_id": "room_201",
+            "entity_name": "大会議室201",
+            "point_id": "0be68e48-f1da-4093-998d-001fd9907425",
+            "parent_id": "d76d620f-d07e-4d4f-8b79-6771ee021157"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_015_power",
+            "entity_name": "会議室303 エアコン1 電源",
+            "point_id": "45d76ddb-961d-4953-bd7d-e2aed715fc1e",
+            "parent_id": "57ce19af-73cc-4f3e-a7cc-c32b50bf72b6"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_021_temp",
+            "entity_name": "応接室204 環境センサー1 温度",
+            "point_id": "146c69c6-b1a7-4996-b0ff-d596f508fcdd",
+            "parent_id": "5d69972e-5670-471e-b134-ab142d2df606"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_012_setpoint_temp",
+            "entity_name": "応接室204 エアコン1 設定温度",
+            "point_id": "781cf11e-46f5-4f98-a794-81ab16810e2f",
+            "parent_id": "7bd0e097-d47d-4a33-addb-0f3202e65919"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_003_temp",
+            "entity_name": "事務室102 環境センサー1 温度",
+            "point_id": "bc1d7bdf-63d0-4cda-8511-d4a1ee023d45",
+            "parent_id": "c3d55d21-01ba-433c-bfff-f2243e3a23d9"
+        },
+        {
+            "component_type_id": "Level",
+            "entity_id": "level_1F",
+            "entity_name": "1階",
+            "point_id": "e3f9c131-07f1-4884-aac9-676af2923e95",
+            "parent_id": "2b46bcb1-34b8-4842-b34d-852500758e7e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_004_power",
+            "entity_name": "サーバー室105 エアコン1 電源",
+            "point_id": "8a2b050d-f459-49e2-9eb0-174875df22df",
+            "parent_id": "884e7a72-49bc-452e-a0bd-560e7f44f8bb"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_007_status",
+            "entity_name": "倉庫104 温度センサー1 状態",
+            "point_id": "1eeebef5-6209-43eb-b671-86608586c6d5",
+            "parent_id": "62b888a4-be82-48df-847f-5b358891bd32"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_006_humidity",
+            "entity_name": "受付103 環境センサー1 湿度",
+            "point_id": "25945ca2-d0c6-4c05-8485-6bc204f6d08c",
+            "parent_id": "fb78ee02-18ac-4f88-81fa-64ec5e4a908c"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_004_humidity",
+            "entity_name": "事務室102 環境センサー2 湿度",
+            "point_id": "d61e49de-0441-4558-9583-866346968406",
+            "parent_id": "dae8a043-8016-4620-ad37-60eaf9228009"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_010_dimmer",
+            "entity_name": "大会議室201 照明1 調光レベル",
+            "point_id": "7132d272-80cb-4e5c-94aa-8b114a1f0a95",
+            "parent_id": "f810e571-834c-469e-a0cb-1397452f762c"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_027_temp",
+            "entity_name": "秘書室302 環境センサー1 温度",
+            "point_id": "18323ea4-f8ca-416a-8039-6a85f5e3c92f",
+            "parent_id": "67c51371-1b56-4079-a053-772dc60742cf"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_014_dimmer",
+            "entity_name": "事務室202 照明2 調光レベル",
+            "point_id": "6ad2ecad-5d71-4838-9aaa-ba99bde279db",
+            "parent_id": "bdea5bf9-abdb-4f0f-88e8-d2f2339ba1fd"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_002_mode",
+            "entity_name": "事務室102 エアコン1 運転モード",
+            "point_id": "81aa2756-7191-481a-ace3-b52736989140",
+            "parent_id": "66cf0e02-7a7e-4d3d-83cd-eca8973ae81e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_007_status",
+            "entity_name": "倉庫104 照明1 点灯状態",
+            "point_id": "ffca5f81-c479-4e59-8502-d67a235b8013",
+            "parent_id": "acdc7840-9729-4f60-8d16-26c4b9a095f5"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_010_mode",
+            "entity_name": "事務室202 エアコン1 運転モード",
+            "point_id": "7fc780eb-57a0-4ba9-87b3-91eb07e92f8c",
+            "parent_id": "0a3593a9-ebf5-435a-ad84-feed35547c7e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_026_status",
+            "entity_name": "役員室301 温度センサー2 状態",
+            "point_id": "9461b591-2228-4b8b-b465-5e4f6720ba2a",
+            "parent_id": "5f8f2b67-5e74-4713-b7fd-afd9e2bd1909"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_021_status",
+            "entity_name": "役員室301 ダウンライト2 点灯状態",
+            "point_id": "f9fe0037-0308-42d0-95e3-7235d62d5b35",
+            "parent_id": "64a839fc-2818-4df6-8a02-8eded02b4f54"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_003_return_temp",
+            "entity_name": "事務室102 エアコン2 吸込温度",
+            "point_id": "a378307e-1172-4935-8def-3348e30d73e9",
+            "parent_id": "68637b32-8a18-4bf3-a6c4-b621fceed912"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_001_return_temp",
+            "entity_name": "会議室101 エアコン1 吸込温度",
+            "point_id": "37af1e6b-06b4-4b11-9db4-719d5928764e",
+            "parent_id": "b1b37ca9-5882-4b1c-a391-03e0562ccb91"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_012_status",
+            "entity_name": "休憩室106 環境センサー1 状態",
+            "point_id": "7fdaa47d-b79f-4e42-88d4-dbf688cc43b6",
+            "parent_id": "690a869a-e0d8-4c4c-b278-1ff71c5f045e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_025_dimmer",
+            "entity_name": "会議室303 照明2 調光レベル",
+            "point_id": "adf4f01a-7ead-4cf1-abb6-2f4c6bb3b0d3",
+            "parent_id": "8d3d677d-11a5-4301-bd12-0333c2bbfa2e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_007_setpoint_temp",
+            "entity_name": "大会議室201 エアコン1 設定温度",
+            "point_id": "227a12c5-c244-4c7f-9db4-5395f4fb4101",
+            "parent_id": "8eba878e-1344-4715-9c19-479d2daf4344"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_027_humidity",
+            "entity_name": "秘書室302 環境センサー1 湿度",
+            "point_id": "595fa2e1-2e2f-4316-8a15-2eeffe43815f",
+            "parent_id": "67c51371-1b56-4079-a053-772dc60742cf"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_011_status",
+            "entity_name": "大会議室201 照明2 点灯状態",
+            "point_id": "cbb2df3a-f82b-4aa8-93bb-4b69bd23c355",
+            "parent_id": "de503bd4-e62f-4d79-bed0-c661df551b56"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_010_return_temp",
+            "entity_name": "事務室202 エアコン1 吸込温度",
+            "point_id": "f4182b6b-226a-494c-b2c4-6d9476badcd6",
+            "parent_id": "0a3593a9-ebf5-435a-ad84-feed35547c7e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_016_switch",
+            "entity_name": "事務室203 照明2 スイッチ",
+            "point_id": "0dfad5fa-56c6-4dbf-84dc-3b5817e12c90",
+            "parent_id": "e6492164-c8c8-4735-a3ee-f17de98dac57"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_014_status",
+            "entity_name": "事務室202 照明2 点灯状態",
+            "point_id": "150e537c-bf9b-4d50-bec4-7521cef4963c",
+            "parent_id": "bdea5bf9-abdb-4f0f-88e8-d2f2339ba1fd"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_030_co2",
+            "entity_name": "ラウンジ304 環境センサー1 CO2濃度",
+            "point_id": "3c3c0f3f-2ec8-448c-9409-14e04922a04d",
+            "parent_id": "91df9980-e971-47b9-8c60-2a7c88b541ee"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_016_status",
+            "entity_name": "事務室203 照明2 点灯状態",
+            "point_id": "f6d486b7-aff7-4854-bfcc-c87432716054",
+            "parent_id": "e6492164-c8c8-4735-a3ee-f17de98dac57"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_004_status",
+            "entity_name": "事務室102 照明2 点灯状態",
+            "point_id": "783eb0ec-10cf-403d-956a-5dfb65c738f5",
+            "parent_id": "3b3039e8-2c38-4fb8-b024-02b603f5ea7c"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_011_power",
+            "entity_name": "事務室203 エアコン1 電源",
+            "point_id": "3759cbc5-28af-458e-b0df-b5e8b6526693",
+            "parent_id": "dc3dffab-1a6b-4c72-9606-2765c8c41ad0"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_017_status",
+            "entity_name": "応接室204 ダウンライト1 点灯状態",
+            "point_id": "9e3b94ea-9fac-492d-b6dc-0652483d0a48",
+            "parent_id": "2432315a-c47b-441b-9c6a-a01917fae4a6"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_020_switch",
+            "entity_name": "役員室301 ダウンライト1 スイッチ",
+            "point_id": "680e2fa6-b727-4d2d-847a-c019a1c8f823",
+            "parent_id": "50f1d76c-fabb-46a9-b587-b0849b15b363"
+        },
+        {
+            "component_type_id": "Space",
+            "entity_id": "room_303",
+            "entity_name": "会議室303",
+            "point_id": "46f32331-5128-44b4-ba14-e985eb4a647c",
+            "parent_id": "563b9aa9-675e-439c-8cd0-ff2e07733d3e"
+        },
+        {
+            "component_type_id": "Space",
+            "entity_id": "room_302",
+            "entity_name": "秘書室302",
+            "point_id": "4cd25080-fdb8-47e1-98e9-80f7809a23be",
+            "parent_id": "563b9aa9-675e-439c-8cd0-ff2e07733d3e"
+        },
+        {
+            "component_type_id": "Space",
+            "entity_id": "room_106",
+            "entity_name": "休憩室106",
+            "point_id": "7fa8f219-9436-4e2d-a4f3-05fe2925052d",
+            "parent_id": "e3f9c131-07f1-4884-aac9-676af2923e95"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_015_humidity",
+            "entity_name": "大会議室201 環境センサー2 湿度",
+            "point_id": "67c276ee-5333-466e-ae91-995d7678ca07",
+            "parent_id": "1829e394-77e8-41da-afcf-bde67a2e3323"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_012_dimmer",
+            "entity_name": "大会議室201 照明3 調光レベル",
+            "point_id": "b02afbaf-64dc-4867-800e-fcf012abff91",
+            "parent_id": "efaee608-cc11-4ec7-b683-400f0f8c4a14"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_017_co2",
+            "entity_name": "事務室202 環境センサー1 CO2濃度",
+            "point_id": "b03975f0-7a70-4ce2-a2dc-54a7d822b4f3",
+            "parent_id": "0358c7c1-5fc0-4501-82bd-6b704f5ba1aa"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_018_temp",
+            "entity_name": "事務室202 温度センサー2 温度",
+            "point_id": "23f64550-8781-4574-8000-6835505828fb",
+            "parent_id": "570f4304-fb4c-4571-ae74-f94e22abfbb0"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_023_temp",
+            "entity_name": "資料室205 温度センサー1 温度",
+            "point_id": "38f4f9b3-ac43-4cb3-90d9-f5a0302816a8",
+            "parent_id": "65d732de-6643-410a-ac19-d20ba876a521"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_020_temp",
+            "entity_name": "事務室203 温度センサー2 温度",
+            "point_id": "0941e924-8b48-4a48-9570-f2d849289003",
+            "parent_id": "599145b5-0961-42a5-8e83-0eab4f69968f"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_015_status",
+            "entity_name": "会議室303 エアコン1 運転状態",
+            "point_id": "3f516cf0-aeed-4957-987e-54daf2b8a856",
+            "parent_id": "57ce19af-73cc-4f3e-a7cc-c32b50bf72b6"
+        },
+        {
+            "component_type_id": "Site",
+            "entity_id": "site_tokyo_001",
+            "entity_name": "東京第1サイト",
+            "point_id": "9388b8b7-6e4b-43c5-a683-cadbc43dd02b",
+            "parent_id": "$ROOT"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_021_co2",
+            "entity_name": "応接室204 環境センサー1 CO2濃度",
+            "point_id": "5fa5d74a-179d-44d5-921a-5ff86eeb7101",
+            "parent_id": "5d69972e-5670-471e-b134-ab142d2df606"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_003_status",
+            "entity_name": "事務室102 環境センサー1 状態",
+            "point_id": "532243ca-6da7-4fb1-9a68-d11646e6e8b4",
+            "parent_id": "c3d55d21-01ba-433c-bfff-f2243e3a23d9"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_009_status",
+            "entity_name": "サーバー室105 温度センサー2 状態",
+            "point_id": "37f291c8-993c-4193-9f2d-66c3122c4239",
+            "parent_id": "b11fe38d-d77a-41ac-9915-e90d9508c5ec"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_026_dimmer",
+            "entity_name": "ラウンジ304 照明1 調光レベル",
+            "point_id": "028a3d93-823a-4b42-8ab8-6cf9aab066ac",
+            "parent_id": "29da340f-335e-4d0a-a418-0a87316bf640"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_001_status",
+            "entity_name": "会議室101 エアコン1 運転状態",
+            "point_id": "95cbbe1b-34da-45ba-8128-8dd452ec2e34",
+            "parent_id": "b1b37ca9-5882-4b1c-a391-03e0562ccb91"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_009_mode",
+            "entity_name": "大会議室201 エアコン3 運転モード",
+            "point_id": "d40d197e-d136-4a99-9e56-10f2dfb18757",
+            "parent_id": "6647a38d-72e9-4e93-a5e9-2c20151f86a2"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_008_humidity",
+            "entity_name": "サーバー室105 環境センサー1 湿度",
+            "point_id": "4dd1b14b-81ef-402a-ac34-933910dad6a6",
+            "parent_id": "b10ccd99-b24f-4035-8690-aea16234517c"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_006_status",
+            "entity_name": "休憩室106 エアコン1 運転状態",
+            "point_id": "1f949ce3-dfef-4ca6-9738-4aa8f9e1080a",
+            "parent_id": "7abab55b-4cfa-41fb-984e-424361285cf4"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_029_temp",
+            "entity_name": "会議室303 温度センサー2 温度",
+            "point_id": "62972a38-828e-4bb9-9969-8dc210f31b10",
+            "parent_id": "4b7b34ba-4d07-47cd-a269-6cf97f984788"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_010_status",
+            "entity_name": "サーバー室105 温度センサー3 状態",
+            "point_id": "760c86d0-57a6-4e84-8759-4e8473bbc145",
+            "parent_id": "b5e86941-df40-4750-ba70-46969a6b6ad5"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_004_setpoint_temp",
+            "entity_name": "サーバー室105 エアコン1 設定温度",
+            "point_id": "c2439aae-733e-4ef7-a996-9613b39496c9",
+            "parent_id": "884e7a72-49bc-452e-a0bd-560e7f44f8bb"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_011_switch",
+            "entity_name": "大会議室201 照明2 スイッチ",
+            "point_id": "a14c3604-ded8-4e27-ab22-9a8e2d1553bf",
+            "parent_id": "de503bd4-e62f-4d79-bed0-c661df551b56"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_019_status",
+            "entity_name": "事務室203 環境センサー1 状態",
+            "point_id": "b7e2428f-6667-40e6-a180-21c64e7bf265",
+            "parent_id": "1c2f51f1-c0e5-4351-8efc-4db107faa215"
+        },
+        {
+            "component_type_id": "Space",
+            "entity_id": "room_102",
+            "entity_name": "事務室102",
+            "point_id": "b0ab2a16-0b3b-4a27-ae13-d544aadc0c56",
+            "parent_id": "e3f9c131-07f1-4884-aac9-676af2923e95"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_022_temp",
+            "entity_name": "応接室204 温度センサー2 温度",
+            "point_id": "ae1b57ce-1941-4438-bb41-ecffe501ec1f",
+            "parent_id": "55e0e2f8-a9b2-42ee-902f-5e8d2db84677"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_001_mode",
+            "entity_name": "会議室101 エアコン1 運転モード",
+            "point_id": "3e4695c2-1bb5-43a7-ad52-92fc31719e9e",
+            "parent_id": "b1b37ca9-5882-4b1c-a391-03e0562ccb91"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_014_setpoint_temp",
+            "entity_name": "秘書室302 エアコン1 設定温度",
+            "point_id": "e944bbc9-bc62-43c5-afae-ab82ba8b15d8",
+            "parent_id": "a19ea9f3-94e7-4986-97c1-ad2c668e1b63"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_010_status",
+            "entity_name": "事務室202 エアコン1 運転状態",
+            "point_id": "020d149a-fdc0-4393-8320-6fe998136832",
+            "parent_id": "0a3593a9-ebf5-435a-ad84-feed35547c7e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_025_co2",
+            "entity_name": "役員室301 環境センサー1 CO2濃度",
+            "point_id": "48548b35-c1c0-4f0b-9376-a395a84665e6",
+            "parent_id": "53f1416d-e0fd-4019-8bf4-21e84c3eda7c"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_005_mode",
+            "entity_name": "サーバー室105 エアコン2 運転モード",
+            "point_id": "91981fef-f754-4ee8-93f2-7f0cca3bfbc2",
+            "parent_id": "2b7976b3-ae2e-4b3f-8866-88882c44a8a4"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_008_mode",
+            "entity_name": "大会議室201 エアコン2 運転モード",
+            "point_id": "5a2de6d9-41e7-4ad2-96a2-077f89f6f100",
+            "parent_id": "d49e32c2-4dba-4e3b-9749-f2a8e708b2dd"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_014_status",
+            "entity_name": "大会議室201 環境センサー1 状態",
+            "point_id": "3528c358-ad18-46dc-8a2d-efd7af9440a5",
+            "parent_id": "4f3de287-ec68-4ad6-832e-d49b62d28f4b"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_017_humidity",
+            "entity_name": "事務室202 環境センサー1 湿度",
+            "point_id": "95db9a92-b3ee-446b-af65-b540ab615295",
+            "parent_id": "0358c7c1-5fc0-4501-82bd-6b704f5ba1aa"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_015_switch",
+            "entity_name": "事務室203 照明1 スイッチ",
+            "point_id": "ac0ec54f-98ff-466c-a02c-2da5882fd00a",
+            "parent_id": "2d1df50f-7e04-41d2-8fbd-3a99f198da0f"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_006_dimmer",
+            "entity_name": "受付103 照明1 調光レベル",
+            "point_id": "83856657-b229-4fc1-b59f-d977f1fe8565",
+            "parent_id": "46a50816-990b-4ba9-bec0-c7430641b9b9"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_003_power",
+            "entity_name": "事務室102 エアコン2 電源",
+            "point_id": "b72016fb-aff1-4813-89d5-99510d792dca",
+            "parent_id": "68637b32-8a18-4bf3-a6c4-b621fceed912"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_015_return_temp",
+            "entity_name": "会議室303 エアコン1 吸込温度",
+            "point_id": "4ee3b6cb-1a9a-4eb9-8f50-6e13609167e2",
+            "parent_id": "57ce19af-73cc-4f3e-a7cc-c32b50bf72b6"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_009_power",
+            "entity_name": "大会議室201 エアコン3 電源",
+            "point_id": "62233d27-3c2e-4099-87f1-76e1fad28440",
+            "parent_id": "6647a38d-72e9-4e93-a5e9-2c20151f86a2"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_001_dimmer",
+            "entity_name": "会議室101 照明1 調光レベル",
+            "point_id": "924ebae7-6415-4c63-9c57-56ab2269770f",
+            "parent_id": "258847d8-1a6b-4bc5-9e99-f7e0bd3ad615"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_017_temp",
+            "entity_name": "事務室202 環境センサー1 温度",
+            "point_id": "6d92dbc5-76ac-4263-b2fb-f0599275de56",
+            "parent_id": "0358c7c1-5fc0-4501-82bd-6b704f5ba1aa"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_018_switch",
+            "entity_name": "応接室204 ダウンライト2 スイッチ",
+            "point_id": "325927d2-72e2-400e-aea7-0da6773c134d",
+            "parent_id": "e6f15178-44fd-4ec2-911d-c98afee5e842"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_016_temp",
+            "entity_name": "大会議室201 温度センサー3 温度",
+            "point_id": "80b90b13-4d12-4250-a515-08e20e848451",
+            "parent_id": "fd1000b3-0c2c-4eec-801e-a128fb3bae76"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_026_switch",
+            "entity_name": "ラウンジ304 照明1 スイッチ",
+            "point_id": "20af30f8-4808-43de-b1a9-30c693011b63",
+            "parent_id": "29da340f-335e-4d0a-a418-0a87316bf640"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_011_setpoint_temp",
+            "entity_name": "事務室203 エアコン1 設定温度",
+            "point_id": "6e888d56-e434-44df-ab9a-ec25c278276a",
+            "parent_id": "dc3dffab-1a6b-4c72-9606-2765c8c41ad0"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_029_status",
+            "entity_name": "会議室303 温度センサー2 状態",
+            "point_id": "4222df44-fe22-48e5-ba55-701aa60e3bf5",
+            "parent_id": "4b7b34ba-4d07-47cd-a269-6cf97f984788"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_020_dimmer",
+            "entity_name": "役員室301 ダウンライト1 調光レベル",
+            "point_id": "b9e3bd97-b392-44ba-b33d-3acd1a257af7",
+            "parent_id": "50f1d76c-fabb-46a9-b587-b0849b15b363"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_002_status",
+            "entity_name": "事務室102 エアコン1 運転状態",
+            "point_id": "cd065217-c058-4c82-a0a4-0d350729669d",
+            "parent_id": "66cf0e02-7a7e-4d3d-83cd-eca8973ae81e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_006_status",
+            "entity_name": "受付103 照明1 点灯状態",
+            "point_id": "6ec10b7c-e3b5-4e2b-b087-efcc3c8e9930",
+            "parent_id": "46a50816-990b-4ba9-bec0-c7430641b9b9"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_027_switch",
+            "entity_name": "ラウンジ304 照明2 スイッチ",
+            "point_id": "062a605c-3c5b-4ec1-b3c7-c08d5086c9c3",
+            "parent_id": "669fe7ed-7434-4438-b638-4a843bcdfcd8"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_030_status",
+            "entity_name": "ラウンジ304 環境センサー1 状態",
+            "point_id": "498f1233-42d7-44ec-b0ea-5074b9d6f3df",
+            "parent_id": "91df9980-e971-47b9-8c60-2a7c88b541ee"
+        },
+        {
+            "component_type_id": "Level",
+            "entity_id": "level_3F",
+            "entity_name": "3階",
+            "point_id": "563b9aa9-675e-439c-8cd0-ff2e07733d3e",
+            "parent_id": "2b46bcb1-34b8-4842-b34d-852500758e7e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_021_dimmer",
+            "entity_name": "役員室301 ダウンライト2 調光レベル",
+            "point_id": "b43d11dc-172f-4f18-aeff-c49007c61e58",
+            "parent_id": "64a839fc-2818-4df6-8a02-8eded02b4f54"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_013_power",
+            "entity_name": "役員室301 エアコン1 電源",
+            "point_id": "bca8244f-538a-470a-a2e1-be6b236a97e4",
+            "parent_id": "048a994b-c62a-4de6-bb07-0a3571081f28"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_009_dimmer",
+            "entity_name": "休憩室106 照明1 調光レベル",
+            "point_id": "7b171769-1499-4ac4-9a53-9d0af12a85ca",
+            "parent_id": "f94ede9d-42e5-4fd3-8969-1de5323de341"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_019_temp",
+            "entity_name": "事務室203 環境センサー1 温度",
+            "point_id": "0670415c-6a03-4e03-8ac4-0cad7028228f",
+            "parent_id": "1c2f51f1-c0e5-4351-8efc-4db107faa215"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_012_power",
+            "entity_name": "応接室204 エアコン1 電源",
+            "point_id": "f486c9fb-071a-4375-b2c7-f244fb1aa6c7",
+            "parent_id": "7bd0e097-d47d-4a33-addb-0f3202e65919"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_022_status",
+            "entity_name": "応接室204 温度センサー2 状態",
+            "point_id": "46b5c565-d593-4535-b016-107406e87543",
+            "parent_id": "55e0e2f8-a9b2-42ee-902f-5e8d2db84677"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_010_setpoint_temp",
+            "entity_name": "事務室202 エアコン1 設定温度",
+            "point_id": "600a8d92-330d-4476-970c-1b2b1f76ef5b",
+            "parent_id": "0a3593a9-ebf5-435a-ad84-feed35547c7e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_027_dimmer",
+            "entity_name": "ラウンジ304 照明2 調光レベル",
+            "point_id": "49b3f72b-2815-4af4-9c52-63e9b604ae63",
+            "parent_id": "669fe7ed-7434-4438-b638-4a843bcdfcd8"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_009_setpoint_temp",
+            "entity_name": "大会議室201 エアコン3 設定温度",
+            "point_id": "5805d31b-c582-42e2-b32c-65a20e162516",
+            "parent_id": "6647a38d-72e9-4e93-a5e9-2c20151f86a2"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_005_temp",
+            "entity_name": "事務室102 温度センサー3 温度",
+            "point_id": "842b5b36-ef2a-468e-b988-29ca0dc001b4",
+            "parent_id": "fc96ae51-2ef6-4686-a45e-648da7ef14d7"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_013_temp",
+            "entity_name": "休憩室106 温度センサー2 温度",
+            "point_id": "fabe1c16-1236-46a7-85dd-feeaa85d69b1",
+            "parent_id": "67610bc5-d776-4f57-a74f-cb2934dc7930"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_005_status",
+            "entity_name": "事務室102 照明3 点灯状態",
+            "point_id": "7a5a8c59-e5ec-4aff-92cb-49933de8cccc",
+            "parent_id": "cb766d4d-0ac5-4e4f-ac36-1788e431037b"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_008_setpoint_temp",
+            "entity_name": "大会議室201 エアコン2 設定温度",
+            "point_id": "244f8d3a-c2b1-4d4d-9cd3-c7dfa2438450",
+            "parent_id": "d49e32c2-4dba-4e3b-9749-f2a8e708b2dd"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_002_dimmer",
+            "entity_name": "会議室101 照明2 調光レベル",
+            "point_id": "2609a7ba-4071-42fa-a12b-6672b349f741",
+            "parent_id": "478e8d06-a2aa-4eb3-812c-a038236acc85"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_001_humidity",
+            "entity_name": "会議室101 環境センサー1 湿度",
+            "point_id": "588d1d42-6828-4adf-853e-d3de162f434f",
+            "parent_id": "e0bd83b0-0db8-4d28-a1e9-d9f61d4c0719"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_027_co2",
+            "entity_name": "秘書室302 環境センサー1 CO2濃度",
+            "point_id": "79ae649e-1013-4c7a-acc5-09b0699bf7f2",
+            "parent_id": "67c51371-1b56-4079-a053-772dc60742cf"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_025_status",
+            "entity_name": "会議室303 照明2 点灯状態",
+            "point_id": "cd7b9bdc-f7da-48b8-ac8d-b479d89a17f2",
+            "parent_id": "8d3d677d-11a5-4301-bd12-0333c2bbfa2e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_014_return_temp",
+            "entity_name": "秘書室302 エアコン1 吸込温度",
+            "point_id": "ffec7926-77a0-4d0b-ac3d-586ce36e0d77",
+            "parent_id": "a19ea9f3-94e7-4986-97c1-ad2c668e1b63"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_030_temp",
+            "entity_name": "ラウンジ304 環境センサー1 温度",
+            "point_id": "fb949d96-4879-423a-b0e7-e5369f684810",
+            "parent_id": "91df9980-e971-47b9-8c60-2a7c88b541ee"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_021_switch",
+            "entity_name": "役員室301 ダウンライト2 スイッチ",
+            "point_id": "69492076-eadd-48b0-b39f-8bf66b2aeb79",
+            "parent_id": "64a839fc-2818-4df6-8a02-8eded02b4f54"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_019_humidity",
+            "entity_name": "事務室203 環境センサー1 湿度",
+            "point_id": "81dea382-fbf0-4b73-9e94-e38c295dfe98",
+            "parent_id": "1c2f51f1-c0e5-4351-8efc-4db107faa215"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_018_dimmer",
+            "entity_name": "応接室204 ダウンライト2 調光レベル",
+            "point_id": "efd2f9fc-4a4d-43c6-8839-bc0d9e939d20",
+            "parent_id": "e6f15178-44fd-4ec2-911d-c98afee5e842"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_031_temp",
+            "entity_name": "ラウンジ304 温度センサー2 温度",
+            "point_id": "9de8082a-66e0-4d43-80ee-03b3d36b1df5",
+            "parent_id": "0ec5cd50-f9e3-409d-83e4-00013e019f80"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_023_dimmer",
+            "entity_name": "秘書室302 照明1 調光レベル",
+            "point_id": "6eeb34d3-045d-470e-a080-0063413e34a8",
+            "parent_id": "ac1c05d9-3ca2-42e8-9e32-631adb41df56"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_003_switch",
+            "entity_name": "事務室102 照明1 スイッチ",
+            "point_id": "5dfc9152-843a-4319-9e02-23f3b637f0b5",
+            "parent_id": "995c6f56-60fa-413e-a065-1efcc5973a69"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_028_co2",
+            "entity_name": "会議室303 環境センサー1 CO2濃度",
+            "point_id": "a0c27ac3-739b-4b06-9d8c-05842e6d9c95",
+            "parent_id": "7b83a3ff-f537-4a79-aebc-e6db429782b5"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_020_status",
+            "entity_name": "事務室203 温度センサー2 状態",
+            "point_id": "90701a13-fa4c-46c5-b9f0-6d640f5a74bd",
+            "parent_id": "599145b5-0961-42a5-8e83-0eab4f69968f"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_011_status",
+            "entity_name": "サーバー室105 温度センサー4 状態",
+            "point_id": "27f7d3c0-ebe3-4c90-a261-2917ec5d4b37",
+            "parent_id": "1e15b460-6339-45ab-bbbd-a5c9b65d5117"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_025_humidity",
+            "entity_name": "役員室301 環境センサー1 湿度",
+            "point_id": "747d0cf3-96e0-4b2f-8dce-ff4c92a5cbf0",
+            "parent_id": "53f1416d-e0fd-4019-8bf4-21e84c3eda7c"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_004_co2",
+            "entity_name": "事務室102 環境センサー2 CO2濃度",
+            "point_id": "33b9a597-6d30-4b72-af0b-30046fabc799",
+            "parent_id": "dae8a043-8016-4620-ad37-60eaf9228009"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_018_status",
+            "entity_name": "応接室204 ダウンライト2 点灯状態",
+            "point_id": "4c09375b-a8b1-4184-820b-15cbfdd97e2c",
+            "parent_id": "e6f15178-44fd-4ec2-911d-c98afee5e842"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_013_mode",
+            "entity_name": "役員室301 エアコン1 運転モード",
+            "point_id": "3d9309dc-45f8-4def-8563-237eca23268d",
+            "parent_id": "048a994b-c62a-4de6-bb07-0a3571081f28"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_009_status",
+            "entity_name": "大会議室201 エアコン3 運転状態",
+            "point_id": "b994cd2c-eeaa-42c0-a27c-ed1196046c6e",
+            "parent_id": "6647a38d-72e9-4e93-a5e9-2c20151f86a2"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_003_setpoint_temp",
+            "entity_name": "事務室102 エアコン2 設定温度",
+            "point_id": "9d0c2f1e-96ea-4e11-9ba6-144708ff4f6c",
+            "parent_id": "68637b32-8a18-4bf3-a6c4-b621fceed912"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_002_power",
+            "entity_name": "事務室102 エアコン1 電源",
+            "point_id": "b3d45282-6c2f-4cc9-a2e4-6f0e3cf9d028",
+            "parent_id": "66cf0e02-7a7e-4d3d-83cd-eca8973ae81e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_005_return_temp",
+            "entity_name": "サーバー室105 エアコン2 吸込温度",
+            "point_id": "c30100e7-7a10-4dde-91f3-859ebcdc4c4a",
+            "parent_id": "2b7976b3-ae2e-4b3f-8866-88882c44a8a4"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_022_status",
+            "entity_name": "役員室301 ダウンライト3 点灯状態",
+            "point_id": "cdfb8b37-5e4d-4759-b96b-500dd387565e",
+            "parent_id": "6581c5f2-b3ca-4268-8a4b-2966538cb8eb"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_014_humidity",
+            "entity_name": "大会議室201 環境センサー1 湿度",
+            "point_id": "4fc74fe6-d428-4b45-8585-ec5c9e5a3345",
+            "parent_id": "4f3de287-ec68-4ad6-832e-d49b62d28f4b"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_003_humidity",
+            "entity_name": "事務室102 環境センサー1 湿度",
+            "point_id": "433eb826-e270-4f64-9118-6ff5f15bfcb6",
+            "parent_id": "c3d55d21-01ba-433c-bfff-f2243e3a23d9"
+        },
+        {
+            "component_type_id": "Space",
+            "entity_id": "room_104",
+            "entity_name": "倉庫104",
+            "point_id": "19211ac8-f885-46b3-99dd-d238e20246b0",
+            "parent_id": "e3f9c131-07f1-4884-aac9-676af2923e95"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_021_status",
+            "entity_name": "応接室204 環境センサー1 状態",
+            "point_id": "390b00d7-b19b-476f-bf4d-b779b213286b",
+            "parent_id": "5d69972e-5670-471e-b134-ab142d2df606"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_007_power",
+            "entity_name": "大会議室201 エアコン1 電源",
+            "point_id": "21ef92e7-212f-4834-a0bb-d650713691d3",
+            "parent_id": "8eba878e-1344-4715-9c19-479d2daf4344"
+        },
+        {
+            "component_type_id": "Space",
+            "entity_id": "room_203",
+            "entity_name": "事務室203",
+            "point_id": "9ee560ef-add6-4558-8900-4110a539c4f8",
+            "parent_id": "d76d620f-d07e-4d4f-8b79-6771ee021157"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_011_return_temp",
+            "entity_name": "事務室203 エアコン1 吸込温度",
+            "point_id": "0a361748-c0e5-4865-b736-84ab437d910f",
+            "parent_id": "dc3dffab-1a6b-4c72-9606-2765c8c41ad0"
+        },
+        {
+            "component_type_id": "Space",
+            "entity_id": "room_105",
+            "entity_name": "サーバー室105",
+            "point_id": "47feb7b7-8b99-4b7e-9aa9-52f3214c90a2",
+            "parent_id": "e3f9c131-07f1-4884-aac9-676af2923e95"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_012_co2",
+            "entity_name": "休憩室106 環境センサー1 CO2濃度",
+            "point_id": "abb4dbdd-f5e7-4b10-969a-5ebdc5dac48a",
+            "parent_id": "690a869a-e0d8-4c4c-b278-1ff71c5f045e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_025_status",
+            "entity_name": "役員室301 環境センサー1 状態",
+            "point_id": "c7989833-616a-4da6-b812-f50d76961996",
+            "parent_id": "53f1416d-e0fd-4019-8bf4-21e84c3eda7c"
+        },
+        {
+            "component_type_id": "Building",
+            "entity_id": "building_A",
+            "entity_name": "Aビル",
+            "point_id": "2b46bcb1-34b8-4842-b34d-852500758e7e",
+            "parent_id": "9388b8b7-6e4b-43c5-a683-cadbc43dd02b"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_008_return_temp",
+            "entity_name": "大会議室201 エアコン2 吸込温度",
+            "point_id": "365da9ce-1b93-47b7-8039-4e0531f64573",
+            "parent_id": "d49e32c2-4dba-4e3b-9749-f2a8e708b2dd"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_012_mode",
+            "entity_name": "応接室204 エアコン1 運転モード",
+            "point_id": "4caf0cc9-2e84-4a75-b9ec-3cb96f3c34b1",
+            "parent_id": "7bd0e097-d47d-4a33-addb-0f3202e65919"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_004_dimmer",
+            "entity_name": "事務室102 照明2 調光レベル",
+            "point_id": "6e44ba12-34d2-4edb-91b9-03ce57789d47",
+            "parent_id": "3b3039e8-2c38-4fb8-b024-02b603f5ea7c"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_014_co2",
+            "entity_name": "大会議室201 環境センサー1 CO2濃度",
+            "point_id": "87c3ae30-51cd-4d26-86e0-3ccb0498278f",
+            "parent_id": "4f3de287-ec68-4ad6-832e-d49b62d28f4b"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_009_temp",
+            "entity_name": "サーバー室105 温度センサー2 温度",
+            "point_id": "07ee560b-5434-41f3-b579-56cb22eb2552",
+            "parent_id": "b11fe38d-d77a-41ac-9915-e90d9508c5ec"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_022_switch",
+            "entity_name": "役員室301 ダウンライト3 スイッチ",
+            "point_id": "9a652993-c58f-496d-b06a-a25da7c674a6",
+            "parent_id": "6581c5f2-b3ca-4268-8a4b-2966538cb8eb"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_009_switch",
+            "entity_name": "休憩室106 照明1 スイッチ",
+            "point_id": "d15c5332-0020-4afe-94d8-aac8d15fc081",
+            "parent_id": "f94ede9d-42e5-4fd3-8969-1de5323de341"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_004_switch",
+            "entity_name": "事務室102 照明2 スイッチ",
+            "point_id": "37dfc0c9-c645-406c-814e-21194e4cc736",
+            "parent_id": "3b3039e8-2c38-4fb8-b024-02b603f5ea7c"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_017_dimmer",
+            "entity_name": "応接室204 ダウンライト1 調光レベル",
+            "point_id": "362a71ce-967c-4711-a9c1-3f790ed028ed",
+            "parent_id": "2432315a-c47b-441b-9c6a-a01917fae4a6"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_008_switch",
+            "entity_name": "サーバー室105 照明1 スイッチ",
+            "point_id": "4615d163-cfd3-41a8-a9e0-ef80c6110692",
+            "parent_id": "c479ff2f-e576-4527-b7c9-1093b36b33ff"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_022_dimmer",
+            "entity_name": "役員室301 ダウンライト3 調光レベル",
+            "point_id": "cbad536d-e03e-4fca-8e4d-b0d1159201a1",
+            "parent_id": "6581c5f2-b3ca-4268-8a4b-2966538cb8eb"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_028_humidity",
+            "entity_name": "会議室303 環境センサー1 湿度",
+            "point_id": "9ce8ec7e-0522-47c1-8009-e25758f88115",
+            "parent_id": "7b83a3ff-f537-4a79-aebc-e6db429782b5"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_019_co2",
+            "entity_name": "事務室203 環境センサー1 CO2濃度",
+            "point_id": "1027b991-3f5a-4b53-9907-605cabc2301d",
+            "parent_id": "1c2f51f1-c0e5-4351-8efc-4db107faa215"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_002_switch",
+            "entity_name": "会議室101 照明2 スイッチ",
+            "point_id": "24b4949b-eab7-4270-8d84-e1576f36eadf",
+            "parent_id": "478e8d06-a2aa-4eb3-812c-a038236acc85"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_014_status",
+            "entity_name": "秘書室302 エアコン1 運転状態",
+            "point_id": "68427269-15fc-4011-839b-0bf854e6a73e",
+            "parent_id": "a19ea9f3-94e7-4986-97c1-ad2c668e1b63"
+        },
+        {
+            "component_type_id": "Space",
+            "entity_id": "room_301",
+            "entity_name": "役員室301",
+            "point_id": "91151df5-8cae-44ad-97c5-024888ba5a06",
+            "parent_id": "563b9aa9-675e-439c-8cd0-ff2e07733d3e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_004_return_temp",
+            "entity_name": "サーバー室105 エアコン1 吸込温度",
+            "point_id": "687cc58a-2427-4661-bcb6-df4ab355cd08",
+            "parent_id": "884e7a72-49bc-452e-a0bd-560e7f44f8bb"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_026_temp",
+            "entity_name": "役員室301 温度センサー2 温度",
+            "point_id": "8f3d818f-5204-4871-9355-ccdc007bd67f",
+            "parent_id": "5f8f2b67-5e74-4713-b7fd-afd9e2bd1909"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_003_co2",
+            "entity_name": "事務室102 環境センサー1 CO2濃度",
+            "point_id": "1600563b-fee0-4ece-b578-a73e847af50d",
+            "parent_id": "c3d55d21-01ba-433c-bfff-f2243e3a23d9"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_020_status",
+            "entity_name": "役員室301 ダウンライト1 点灯状態",
+            "point_id": "10c2a128-3cc7-48d8-9de9-2efe74b8dda1",
+            "parent_id": "50f1d76c-fabb-46a9-b587-b0849b15b363"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_011_mode",
+            "entity_name": "事務室203 エアコン1 運転モード",
+            "point_id": "eabdb849-1456-4360-ba05-43f98858cd31",
+            "parent_id": "dc3dffab-1a6b-4c72-9606-2765c8c41ad0"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_015_mode",
+            "entity_name": "会議室303 エアコン1 運転モード",
+            "point_id": "226e234a-9646-4ef8-b24f-8b61337e3f02",
+            "parent_id": "57ce19af-73cc-4f3e-a7cc-c32b50bf72b6"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_023_status",
+            "entity_name": "資料室205 温度センサー1 状態",
+            "point_id": "666ae1c8-ad3e-44f3-bb1b-5f87a0d274fe",
+            "parent_id": "65d732de-6643-410a-ac19-d20ba876a521"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_021_humidity",
+            "entity_name": "応接室204 環境センサー1 湿度",
+            "point_id": "79b5a55e-63cd-43fa-9a7b-5eb7c8d79ec3",
+            "parent_id": "5d69972e-5670-471e-b134-ab142d2df606"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_023_switch",
+            "entity_name": "秘書室302 照明1 スイッチ",
+            "point_id": "8da80e50-e74b-49fa-bb67-e2685bed9f17",
+            "parent_id": "ac1c05d9-3ca2-42e8-9e32-631adb41df56"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_015_status",
+            "entity_name": "大会議室201 環境センサー2 状態",
+            "point_id": "f1f3f0aa-0bcd-4037-ab54-2be45688bc75",
+            "parent_id": "1829e394-77e8-41da-afcf-bde67a2e3323"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_001_status",
+            "entity_name": "会議室101 照明1 点灯状態",
+            "point_id": "b93718a4-2768-4182-96a2-837fb14565a2",
+            "parent_id": "258847d8-1a6b-4bc5-9e99-f7e0bd3ad615"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_010_status",
+            "entity_name": "大会議室201 照明1 点灯状態",
+            "point_id": "27ebbe43-d521-4e40-8eaf-7bc075ff0d28",
+            "parent_id": "f810e571-834c-469e-a0cb-1397452f762c"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_027_status",
+            "entity_name": "ラウンジ304 照明2 点灯状態",
+            "point_id": "aa3b4db7-3840-423e-ad83-e78410e9c03c",
+            "parent_id": "669fe7ed-7434-4438-b638-4a843bcdfcd8"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_001_co2",
+            "entity_name": "会議室101 環境センサー1 CO2濃度",
+            "point_id": "ee2ec4de-0567-432c-9818-d361bd66bb23",
+            "parent_id": "e0bd83b0-0db8-4d28-a1e9-d9f61d4c0719"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_008_power",
+            "entity_name": "大会議室201 エアコン2 電源",
+            "point_id": "9bc19746-0808-401c-a818-ffc96507bc4f",
+            "parent_id": "d49e32c2-4dba-4e3b-9749-f2a8e708b2dd"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_027_status",
+            "entity_name": "秘書室302 環境センサー1 状態",
+            "point_id": "618fa3d3-49bf-4222-8c81-84ae0e896057",
+            "parent_id": "67c51371-1b56-4079-a053-772dc60742cf"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_007_mode",
+            "entity_name": "大会議室201 エアコン1 運転モード",
+            "point_id": "233372d9-c55f-401a-b8a4-b8d66cb54d53",
+            "parent_id": "8eba878e-1344-4715-9c19-479d2daf4344"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_001_switch",
+            "entity_name": "会議室101 照明1 スイッチ",
+            "point_id": "df46f18c-ea39-4108-800b-ad55e74b2264",
+            "parent_id": "258847d8-1a6b-4bc5-9e99-f7e0bd3ad615"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_013_status",
+            "entity_name": "休憩室106 温度センサー2 状態",
+            "point_id": "e66c950b-d666-4620-a578-e929f90436e4",
+            "parent_id": "67610bc5-d776-4f57-a74f-cb2934dc7930"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_007_switch",
+            "entity_name": "倉庫104 照明1 スイッチ",
+            "point_id": "644d4873-d647-415c-984d-05b97c1efe8d",
+            "parent_id": "acdc7840-9729-4f60-8d16-26c4b9a095f5"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_023_status",
+            "entity_name": "秘書室302 照明1 点灯状態",
+            "point_id": "a86467a0-8a66-4240-81ae-14b150bfbb3e",
+            "parent_id": "ac1c05d9-3ca2-42e8-9e32-631adb41df56"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_014_mode",
+            "entity_name": "秘書室302 エアコン1 運転モード",
+            "point_id": "1a2cb83e-70b2-4ee8-a351-514ea638b3d8",
+            "parent_id": "a19ea9f3-94e7-4986-97c1-ad2c668e1b63"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_026_status",
+            "entity_name": "ラウンジ304 照明1 点灯状態",
+            "point_id": "0d3940b5-b2b4-4285-8bb6-461dc6461ba6",
+            "parent_id": "29da340f-335e-4d0a-a418-0a87316bf640"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_005_status",
+            "entity_name": "サーバー室105 エアコン2 運転状態",
+            "point_id": "5ec031e1-5fcc-4d39-b252-162650da318c",
+            "parent_id": "2b7976b3-ae2e-4b3f-8866-88882c44a8a4"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_008_status",
+            "entity_name": "サーバー室105 照明1 点灯状態",
+            "point_id": "ca534a73-e7b1-46ac-b2d1-003745d66b1a",
+            "parent_id": "c479ff2f-e576-4527-b7c9-1093b36b33ff"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_025_temp",
+            "entity_name": "役員室301 環境センサー1 温度",
+            "point_id": "e3dd1622-8ffa-449e-a128-89eb4236efd8",
+            "parent_id": "53f1416d-e0fd-4019-8bf4-21e84c3eda7c"
+        },
+        {
+            "component_type_id": "Space",
+            "entity_id": "room_103",
+            "entity_name": "受付103",
+            "point_id": "092774c2-3889-445c-aa8b-19d9cf09d4cd",
+            "parent_id": "e3f9c131-07f1-4884-aac9-676af2923e95"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_006_temp",
+            "entity_name": "受付103 環境センサー1 温度",
+            "point_id": "191c5d0f-1bfc-4f20-a15a-3552e033e43b",
+            "parent_id": "fb78ee02-18ac-4f88-81fa-64ec5e4a908c"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_015_temp",
+            "entity_name": "大会議室201 環境センサー2 温度",
+            "point_id": "279afa86-c3ee-4538-8743-c8d36ab81a00",
+            "parent_id": "1829e394-77e8-41da-afcf-bde67a2e3323"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_032_temp",
+            "entity_name": "ラウンジ304 温度センサー3 温度",
+            "point_id": "685b2b42-db8f-4840-8ce9-3ba3f454782a",
+            "parent_id": "f2eb5199-ccd3-4794-af1d-89e51102e347"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_006_setpoint_temp",
+            "entity_name": "休憩室106 エアコン1 設定温度",
+            "point_id": "c9c35d7e-1a7a-4524-81a1-6c62fa1205f5",
+            "parent_id": "7abab55b-4cfa-41fb-984e-424361285cf4"
+        },
+        {
+            "component_type_id": "Level",
+            "entity_id": "level_2F",
+            "entity_name": "2階",
+            "point_id": "d76d620f-d07e-4d4f-8b79-6771ee021157",
+            "parent_id": "2b46bcb1-34b8-4842-b34d-852500758e7e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_013_status",
+            "entity_name": "役員室301 エアコン1 運転状態",
+            "point_id": "d560743d-622c-4d91-b1a2-c92da8bc58cf",
+            "parent_id": "048a994b-c62a-4de6-bb07-0a3571081f28"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_017_status",
+            "entity_name": "事務室202 環境センサー1 状態",
+            "point_id": "121a5a81-ecb3-453a-8814-cbaa1805bafd",
+            "parent_id": "0358c7c1-5fc0-4501-82bd-6b704f5ba1aa"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_012_return_temp",
+            "entity_name": "応接室204 エアコン1 吸込温度",
+            "point_id": "dacf101d-00d1-4d77-8500-77e90ff71355",
+            "parent_id": "7bd0e097-d47d-4a33-addb-0f3202e65919"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_007_temp",
+            "entity_name": "倉庫104 温度センサー1 温度",
+            "point_id": "830834a3-ba49-42e9-9ea5-df33b798ef71",
+            "parent_id": "62b888a4-be82-48df-847f-5b358891bd32"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_006_mode",
+            "entity_name": "休憩室106 エアコン1 運転モード",
+            "point_id": "d5c774ed-30fe-43f0-9848-8deef08bd7f5",
+            "parent_id": "7abab55b-4cfa-41fb-984e-424361285cf4"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_019_switch",
+            "entity_name": "資料室205 照明1 スイッチ",
+            "point_id": "dfd2b647-becd-43ac-8cbb-3a854835129c",
+            "parent_id": "8e7f52d7-4f0e-42f3-94a4-3eb3aebb390a"
+        },
+        {
+            "component_type_id": "Space",
+            "entity_id": "room_101",
+            "entity_name": "会議室101",
+            "point_id": "9358467c-7f22-4e50-a70f-c794d7679b8e",
+            "parent_id": "e3f9c131-07f1-4884-aac9-676af2923e95"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_013_dimmer",
+            "entity_name": "事務室202 照明1 調光レベル",
+            "point_id": "a6015e08-20b4-400c-b890-7404707707d0",
+            "parent_id": "1f5e310f-888d-4fe6-a63f-d1f70440ad13"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_005_dimmer",
+            "entity_name": "事務室102 照明3 調光レベル",
+            "point_id": "a2f669f1-3af4-4f05-8766-ba4649fc14ab",
+            "parent_id": "cb766d4d-0ac5-4e4f-ac36-1788e431037b"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_008_co2",
+            "entity_name": "サーバー室105 環境センサー1 CO2濃度",
+            "point_id": "56a4756f-1118-4159-8fcb-482347bcbb12",
+            "parent_id": "b10ccd99-b24f-4035-8690-aea16234517c"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_015_dimmer",
+            "entity_name": "事務室203 照明1 調光レベル",
+            "point_id": "8470702e-a794-401e-9abf-587a2c49810b",
+            "parent_id": "2d1df50f-7e04-41d2-8fbd-3a99f198da0f"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_004_temp",
+            "entity_name": "事務室102 環境センサー2 温度",
+            "point_id": "12aacb38-03ec-4752-a1be-ce6f2c3def60",
+            "parent_id": "dae8a043-8016-4620-ad37-60eaf9228009"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_013_status",
+            "entity_name": "事務室202 照明1 点灯状態",
+            "point_id": "9147d8ad-e672-4bfd-912a-0bec86126cf3",
+            "parent_id": "1f5e310f-888d-4fe6-a63f-d1f70440ad13"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_010_power",
+            "entity_name": "事務室202 エアコン1 電源",
+            "point_id": "ff42a4c1-20d5-408c-9385-c59f5175bbf2",
+            "parent_id": "0a3593a9-ebf5-435a-ad84-feed35547c7e"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_019_status",
+            "entity_name": "資料室205 照明1 点灯状態",
+            "point_id": "0370a8bb-ed10-4198-8665-b4ca65e7611c",
+            "parent_id": "8e7f52d7-4f0e-42f3-94a4-3eb3aebb390a"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "pac_006_return_temp",
+            "entity_name": "休憩室106 エアコン1 吸込温度",
+            "point_id": "a9ae5b0b-b1ad-479a-b21c-9ef5ecd52f1e",
+            "parent_id": "7abab55b-4cfa-41fb-984e-424361285cf4"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_024_switch",
+            "entity_name": "会議室303 照明1 スイッチ",
+            "point_id": "b4cfb0af-7202-4e21-ba70-29a75f9549f1",
+            "parent_id": "c6cb9b3e-0097-470c-b7a4-0895908da2f0"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "lighting_006_switch",
+            "entity_name": "受付103 照明1 スイッチ",
+            "point_id": "12499806-b5f1-4c42-9d43-43d613063271",
+            "parent_id": "46a50816-990b-4ba9-bec0-c7430641b9b9"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_010_temp",
+            "entity_name": "サーバー室105 温度センサー3 温度",
+            "point_id": "92fe7938-7fbb-41b1-ab81-ea3e283b28a9",
+            "parent_id": "b5e86941-df40-4750-ba70-46969a6b6ad5"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_031_status",
+            "entity_name": "ラウンジ304 温度センサー2 状態",
+            "point_id": "6dcd3f7e-4744-4700-9460-d8c0ffae4cb0",
+            "parent_id": "0ec5cd50-f9e3-409d-83e4-00013e019f80"
+        },
+        {
+            "component_type_id": "Point",
+            "entity_id": "sensor_002_status",
+            "entity_name": "会議室101 温度センサー2 状態",
+            "point_id": "494e2ef0-a9ca-40ba-8cba-6becfc864e91",
+            "parent_id": "487990f6-45ff-40a8-96f3-6090ec837b58"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_DL_20W_1",
+            "entity_id": "lighting_017",
+            "entity_name": "応接室204 LightingFixture 017",
+            "point_id": "2432315a-c47b-441b-9c6a-a01917fae4a6",
+            "parent_id": "04427411-daf9-41de-8f83-8c9f1e351277"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_ENV_MULTI_01_1",
+            "entity_id": "sensor_030",
+            "entity_name": "ラウンジ304 EnvironmentalSensor 030",
+            "point_id": "91df9980-e971-47b9-8c60-2a7c88b541ee",
+            "parent_id": "71c6e2d6-a89b-4ce7-9e63-503f0819f50a"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_TEMP_ONLY_01_1",
+            "entity_id": "sensor_002",
+            "entity_name": "会議室101 EnvironmentalSensor 002",
+            "point_id": "487990f6-45ff-40a8-96f3-6090ec837b58",
+            "parent_id": "9358467c-7f22-4e50-a70f-c794d7679b8e"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_ENV_MULTI_01_1",
+            "entity_id": "sensor_006",
+            "entity_name": "受付103 EnvironmentalSensor 006",
+            "point_id": "fb78ee02-18ac-4f88-81fa-64ec5e4a908c",
+            "parent_id": "092774c2-3889-445c-aa8b-19d9cf09d4cd"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_40W_1",
+            "entity_id": "lighting_019",
+            "entity_name": "資料室205 LightingFixture 019",
+            "point_id": "8e7f52d7-4f0e-42f3-94a4-3eb3aebb390a",
+            "parent_id": "9abda89b-407e-4dc2-9625-0ff11e969179"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_ENV_MULTI_01_1",
+            "entity_id": "sensor_028",
+            "entity_name": "会議室303 EnvironmentalSensor 028",
+            "point_id": "7b83a3ff-f537-4a79-aebc-e6db429782b5",
+            "parent_id": "46f32331-5128-44b4-ba14-e985eb4a647c"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_60W_1",
+            "entity_id": "lighting_012",
+            "entity_name": "大会議室201 LightingFixture 012",
+            "point_id": "efaee608-cc11-4ec7-b683-400f0f8c4a14",
+            "parent_id": "0be68e48-f1da-4093-998d-001fd9907425"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_40W_1",
+            "entity_id": "lighting_013",
+            "entity_name": "事務室202 LightingFixture 013",
+            "point_id": "1f5e310f-888d-4fe6-a63f-d1f70440ad13",
+            "parent_id": "817a4762-8844-4457-a0dc-4452c7f319dc"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_40W_1",
+            "entity_id": "lighting_001",
+            "entity_name": "会議室101 LightingFixture 001",
+            "point_id": "258847d8-1a6b-4bc5-9e99-f7e0bd3ad615",
+            "parent_id": "9358467c-7f22-4e50-a70f-c794d7679b8e"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_TEMP_ONLY_01_1",
+            "entity_id": "sensor_022",
+            "entity_name": "応接室204 EnvironmentalSensor 022",
+            "point_id": "55e0e2f8-a9b2-42ee-902f-5e8d2db84677",
+            "parent_id": "04427411-daf9-41de-8f83-8c9f1e351277"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_ENV_MULTI_01_1",
+            "entity_id": "sensor_025",
+            "entity_name": "役員室301 EnvironmentalSensor 025",
+            "point_id": "53f1416d-e0fd-4019-8bf4-21e84c3eda7c",
+            "parent_id": "91151df5-8cae-44ad-97c5-024888ba5a06"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_40W_1",
+            "entity_id": "lighting_009",
+            "entity_name": "休憩室106 LightingFixture 009",
+            "point_id": "f94ede9d-42e5-4fd3-8969-1de5323de341",
+            "parent_id": "7fa8f219-9436-4e2d-a4f3-05fe2925052d"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_PackageAirConditioner_PAC_28GV_1",
+            "entity_id": "pac_006",
+            "entity_name": "休憩室106 PackageAirConditioner 006",
+            "point_id": "7abab55b-4cfa-41fb-984e-424361285cf4",
+            "parent_id": "7fa8f219-9436-4e2d-a4f3-05fe2925052d"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_TEMP_ONLY_01_1",
+            "entity_id": "sensor_013",
+            "entity_name": "休憩室106 EnvironmentalSensor 013",
+            "point_id": "67610bc5-d776-4f57-a74f-cb2934dc7930",
+            "parent_id": "7fa8f219-9436-4e2d-a4f3-05fe2925052d"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_PackageAirConditioner_PAC_28GV_1",
+            "entity_id": "pac_015",
+            "entity_name": "会議室303 PackageAirConditioner 015",
+            "point_id": "57ce19af-73cc-4f3e-a7cc-c32b50bf72b6",
+            "parent_id": "46f32331-5128-44b4-ba14-e985eb4a647c"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_PackageAirConditioner_PAC_28GV_1",
+            "entity_id": "pac_014",
+            "entity_name": "秘書室302 PackageAirConditioner 014",
+            "point_id": "a19ea9f3-94e7-4986-97c1-ad2c668e1b63",
+            "parent_id": "4cd25080-fdb8-47e1-98e9-80f7809a23be"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_40W_1",
+            "entity_id": "lighting_002",
+            "entity_name": "会議室101 LightingFixture 002",
+            "point_id": "478e8d06-a2aa-4eb3-812c-a038236acc85",
+            "parent_id": "9358467c-7f22-4e50-a70f-c794d7679b8e"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_40W_1",
+            "entity_id": "lighting_016",
+            "entity_name": "事務室203 LightingFixture 016",
+            "point_id": "e6492164-c8c8-4735-a3ee-f17de98dac57",
+            "parent_id": "9ee560ef-add6-4558-8900-4110a539c4f8"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_PackageAirConditioner_PAC_28GV_1",
+            "entity_id": "pac_012",
+            "entity_name": "応接室204 PackageAirConditioner 012",
+            "point_id": "7bd0e097-d47d-4a33-addb-0f3202e65919",
+            "parent_id": "04427411-daf9-41de-8f83-8c9f1e351277"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_TEMP_ONLY_01_1",
+            "entity_id": "sensor_009",
+            "entity_name": "サーバー室105 EnvironmentalSensor 009",
+            "point_id": "b11fe38d-d77a-41ac-9915-e90d9508c5ec",
+            "parent_id": "47feb7b7-8b99-4b7e-9aa9-52f3214c90a2"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_40W_1",
+            "entity_id": "lighting_015",
+            "entity_name": "事務室203 LightingFixture 015",
+            "point_id": "2d1df50f-7e04-41d2-8fbd-3a99f198da0f",
+            "parent_id": "9ee560ef-add6-4558-8900-4110a539c4f8"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_TEMP_ONLY_01_1",
+            "entity_id": "sensor_026",
+            "entity_name": "役員室301 EnvironmentalSensor 026",
+            "point_id": "5f8f2b67-5e74-4713-b7fd-afd9e2bd1909",
+            "parent_id": "91151df5-8cae-44ad-97c5-024888ba5a06"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_40W_1",
+            "entity_id": "lighting_026",
+            "entity_name": "ラウンジ304 LightingFixture 026",
+            "point_id": "29da340f-335e-4d0a-a418-0a87316bf640",
+            "parent_id": "71c6e2d6-a89b-4ce7-9e63-503f0819f50a"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_ENV_MULTI_01_1",
+            "entity_id": "sensor_017",
+            "entity_name": "事務室202 EnvironmentalSensor 017",
+            "point_id": "0358c7c1-5fc0-4501-82bd-6b704f5ba1aa",
+            "parent_id": "817a4762-8844-4457-a0dc-4452c7f319dc"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_40W_1",
+            "entity_id": "lighting_027",
+            "entity_name": "ラウンジ304 LightingFixture 027",
+            "point_id": "669fe7ed-7434-4438-b638-4a843bcdfcd8",
+            "parent_id": "71c6e2d6-a89b-4ce7-9e63-503f0819f50a"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_DL_20W_1",
+            "entity_id": "lighting_020",
+            "entity_name": "役員室301 LightingFixture 020",
+            "point_id": "50f1d76c-fabb-46a9-b587-b0849b15b363",
+            "parent_id": "91151df5-8cae-44ad-97c5-024888ba5a06"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_PackageAirConditioner_PAC_28GV_1",
+            "entity_id": "pac_003",
+            "entity_name": "事務室102 PackageAirConditioner 003",
+            "point_id": "68637b32-8a18-4bf3-a6c4-b621fceed912",
+            "parent_id": "b0ab2a16-0b3b-4a27-ae13-d544aadc0c56"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_ENV_MULTI_01_1",
+            "entity_id": "sensor_014",
+            "entity_name": "大会議室201 EnvironmentalSensor 014",
+            "point_id": "4f3de287-ec68-4ad6-832e-d49b62d28f4b",
+            "parent_id": "0be68e48-f1da-4093-998d-001fd9907425"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_TEMP_ONLY_01_1",
+            "entity_id": "sensor_023",
+            "entity_name": "資料室205 EnvironmentalSensor 023",
+            "point_id": "65d732de-6643-410a-ac19-d20ba876a521",
+            "parent_id": "9abda89b-407e-4dc2-9625-0ff11e969179"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_ENV_MULTI_01_1",
+            "entity_id": "sensor_004",
+            "entity_name": "事務室102 EnvironmentalSensor 004",
+            "point_id": "dae8a043-8016-4620-ad37-60eaf9228009",
+            "parent_id": "b0ab2a16-0b3b-4a27-ae13-d544aadc0c56"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_DL_20W_1",
+            "entity_id": "lighting_022",
+            "entity_name": "役員室301 LightingFixture 022",
+            "point_id": "6581c5f2-b3ca-4268-8a4b-2966538cb8eb",
+            "parent_id": "91151df5-8cae-44ad-97c5-024888ba5a06"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_DL_20W_1",
+            "entity_id": "lighting_021",
+            "entity_name": "役員室301 LightingFixture 021",
+            "point_id": "64a839fc-2818-4df6-8a02-8eded02b4f54",
+            "parent_id": "91151df5-8cae-44ad-97c5-024888ba5a06"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_DL_20W_1",
+            "entity_id": "lighting_018",
+            "entity_name": "応接室204 LightingFixture 018",
+            "point_id": "e6f15178-44fd-4ec2-911d-c98afee5e842",
+            "parent_id": "04427411-daf9-41de-8f83-8c9f1e351277"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_ENV_MULTI_01_1",
+            "entity_id": "sensor_008",
+            "entity_name": "サーバー室105 EnvironmentalSensor 008",
+            "point_id": "b10ccd99-b24f-4035-8690-aea16234517c",
+            "parent_id": "47feb7b7-8b99-4b7e-9aa9-52f3214c90a2"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_40W_1",
+            "entity_id": "lighting_004",
+            "entity_name": "事務室102 LightingFixture 004",
+            "point_id": "3b3039e8-2c38-4fb8-b024-02b603f5ea7c",
+            "parent_id": "b0ab2a16-0b3b-4a27-ae13-d544aadc0c56"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_PackageAirConditioner_PAC_28GV_1",
+            "entity_id": "pac_010",
+            "entity_name": "事務室202 PackageAirConditioner 010",
+            "point_id": "0a3593a9-ebf5-435a-ad84-feed35547c7e",
+            "parent_id": "817a4762-8844-4457-a0dc-4452c7f319dc"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_TEMP_ONLY_01_1",
+            "entity_id": "sensor_031",
+            "entity_name": "ラウンジ304 EnvironmentalSensor 031",
+            "point_id": "0ec5cd50-f9e3-409d-83e4-00013e019f80",
+            "parent_id": "71c6e2d6-a89b-4ce7-9e63-503f0819f50a"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_TEMP_ONLY_01_1",
+            "entity_id": "sensor_024",
+            "entity_name": "資料室205 EnvironmentalSensor 024",
+            "point_id": "2cd7cd24-b4ec-4634-a069-67a01f94aad0",
+            "parent_id": "9abda89b-407e-4dc2-9625-0ff11e969179"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_ENV_MULTI_01_1",
+            "entity_id": "sensor_027",
+            "entity_name": "秘書室302 EnvironmentalSensor 027",
+            "point_id": "67c51371-1b56-4079-a053-772dc60742cf",
+            "parent_id": "4cd25080-fdb8-47e1-98e9-80f7809a23be"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_TEMP_ONLY_01_1",
+            "entity_id": "sensor_029",
+            "entity_name": "会議室303 EnvironmentalSensor 029",
+            "point_id": "4b7b34ba-4d07-47cd-a269-6cf97f984788",
+            "parent_id": "46f32331-5128-44b4-ba14-e985eb4a647c"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_PackageAirConditioner_PAC_28GV_1",
+            "entity_id": "pac_004",
+            "entity_name": "サーバー室105 PackageAirConditioner 004",
+            "point_id": "884e7a72-49bc-452e-a0bd-560e7f44f8bb",
+            "parent_id": "47feb7b7-8b99-4b7e-9aa9-52f3214c90a2"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_TEMP_ONLY_01_1",
+            "entity_id": "sensor_020",
+            "entity_name": "事務室203 EnvironmentalSensor 020",
+            "point_id": "599145b5-0961-42a5-8e83-0eab4f69968f",
+            "parent_id": "9ee560ef-add6-4558-8900-4110a539c4f8"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_ENV_MULTI_01_1",
+            "entity_id": "sensor_001",
+            "entity_name": "会議室101 EnvironmentalSensor 001",
+            "point_id": "e0bd83b0-0db8-4d28-a1e9-d9f61d4c0719",
+            "parent_id": "9358467c-7f22-4e50-a70f-c794d7679b8e"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_60W_1",
+            "entity_id": "lighting_010",
+            "entity_name": "大会議室201 LightingFixture 010",
+            "point_id": "f810e571-834c-469e-a0cb-1397452f762c",
+            "parent_id": "0be68e48-f1da-4093-998d-001fd9907425"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_40W_1",
+            "entity_id": "lighting_008",
+            "entity_name": "サーバー室105 LightingFixture 008",
+            "point_id": "c479ff2f-e576-4527-b7c9-1093b36b33ff",
+            "parent_id": "47feb7b7-8b99-4b7e-9aa9-52f3214c90a2"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_PackageAirConditioner_PAC_56GV_1",
+            "entity_id": "pac_009",
+            "entity_name": "大会議室201 PackageAirConditioner 009",
+            "point_id": "6647a38d-72e9-4e93-a5e9-2c20151f86a2",
+            "parent_id": "0be68e48-f1da-4093-998d-001fd9907425"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_PackageAirConditioner_PAC_28GV_1",
+            "entity_id": "pac_013",
+            "entity_name": "役員室301 PackageAirConditioner 013",
+            "point_id": "048a994b-c62a-4de6-bb07-0a3571081f28",
+            "parent_id": "91151df5-8cae-44ad-97c5-024888ba5a06"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_ENV_MULTI_01_1",
+            "entity_id": "sensor_012",
+            "entity_name": "休憩室106 EnvironmentalSensor 012",
+            "point_id": "690a869a-e0d8-4c4c-b278-1ff71c5f045e",
+            "parent_id": "7fa8f219-9436-4e2d-a4f3-05fe2925052d"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_TEMP_ONLY_01_1",
+            "entity_id": "sensor_005",
+            "entity_name": "事務室102 EnvironmentalSensor 005",
+            "point_id": "fc96ae51-2ef6-4686-a45e-648da7ef14d7",
+            "parent_id": "b0ab2a16-0b3b-4a27-ae13-d544aadc0c56"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_ENV_MULTI_01_1",
+            "entity_id": "sensor_021",
+            "entity_name": "応接室204 EnvironmentalSensor 021",
+            "point_id": "5d69972e-5670-471e-b134-ab142d2df606",
+            "parent_id": "04427411-daf9-41de-8f83-8c9f1e351277"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_40W_1",
+            "entity_id": "lighting_025",
+            "entity_name": "会議室303 LightingFixture 025",
+            "point_id": "8d3d677d-11a5-4301-bd12-0333c2bbfa2e",
+            "parent_id": "46f32331-5128-44b4-ba14-e985eb4a647c"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_TEMP_ONLY_01_1",
+            "entity_id": "sensor_018",
+            "entity_name": "事務室202 EnvironmentalSensor 018",
+            "point_id": "570f4304-fb4c-4571-ae74-f94e22abfbb0",
+            "parent_id": "817a4762-8844-4457-a0dc-4452c7f319dc"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_ENV_MULTI_01_1",
+            "entity_id": "sensor_019",
+            "entity_name": "事務室203 EnvironmentalSensor 019",
+            "point_id": "1c2f51f1-c0e5-4351-8efc-4db107faa215",
+            "parent_id": "9ee560ef-add6-4558-8900-4110a539c4f8"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_TEMP_ONLY_01_1",
+            "entity_id": "sensor_016",
+            "entity_name": "大会議室201 EnvironmentalSensor 016",
+            "point_id": "fd1000b3-0c2c-4eec-801e-a128fb3bae76",
+            "parent_id": "0be68e48-f1da-4093-998d-001fd9907425"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_TEMP_ONLY_01_1",
+            "entity_id": "sensor_010",
+            "entity_name": "サーバー室105 EnvironmentalSensor 010",
+            "point_id": "b5e86941-df40-4750-ba70-46969a6b6ad5",
+            "parent_id": "47feb7b7-8b99-4b7e-9aa9-52f3214c90a2"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_40W_1",
+            "entity_id": "lighting_014",
+            "entity_name": "事務室202 LightingFixture 014",
+            "point_id": "bdea5bf9-abdb-4f0f-88e8-d2f2339ba1fd",
+            "parent_id": "817a4762-8844-4457-a0dc-4452c7f319dc"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_40W_1",
+            "entity_id": "lighting_007",
+            "entity_name": "倉庫104 LightingFixture 007",
+            "point_id": "acdc7840-9729-4f60-8d16-26c4b9a095f5",
+            "parent_id": "19211ac8-f885-46b3-99dd-d238e20246b0"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_PackageAirConditioner_PAC_28GV_1",
+            "entity_id": "pac_005",
+            "entity_name": "サーバー室105 PackageAirConditioner 005",
+            "point_id": "2b7976b3-ae2e-4b3f-8866-88882c44a8a4",
+            "parent_id": "47feb7b7-8b99-4b7e-9aa9-52f3214c90a2"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_40W_1",
+            "entity_id": "lighting_024",
+            "entity_name": "会議室303 LightingFixture 024",
+            "point_id": "c6cb9b3e-0097-470c-b7a4-0895908da2f0",
+            "parent_id": "46f32331-5128-44b4-ba14-e985eb4a647c"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_TEMP_ONLY_01_1",
+            "entity_id": "sensor_011",
+            "entity_name": "サーバー室105 EnvironmentalSensor 011",
+            "point_id": "1e15b460-6339-45ab-bbbd-a5c9b65d5117",
+            "parent_id": "47feb7b7-8b99-4b7e-9aa9-52f3214c90a2"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_40W_1",
+            "entity_id": "lighting_006",
+            "entity_name": "受付103 LightingFixture 006",
+            "point_id": "46a50816-990b-4ba9-bec0-c7430641b9b9",
+            "parent_id": "092774c2-3889-445c-aa8b-19d9cf09d4cd"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_PackageAirConditioner_PAC_56GV_1",
+            "entity_id": "pac_007",
+            "entity_name": "大会議室201 PackageAirConditioner 007",
+            "point_id": "8eba878e-1344-4715-9c19-479d2daf4344",
+            "parent_id": "0be68e48-f1da-4093-998d-001fd9907425"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_PackageAirConditioner_PAC_28GV_1",
+            "entity_id": "pac_002",
+            "entity_name": "事務室102 PackageAirConditioner 002",
+            "point_id": "66cf0e02-7a7e-4d3d-83cd-eca8973ae81e",
+            "parent_id": "b0ab2a16-0b3b-4a27-ae13-d544aadc0c56"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_PackageAirConditioner_PAC_28GV_1",
+            "entity_id": "pac_001",
+            "entity_name": "会議室101 PackageAirConditioner 001",
+            "point_id": "b1b37ca9-5882-4b1c-a391-03e0562ccb91",
+            "parent_id": "9358467c-7f22-4e50-a70f-c794d7679b8e"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_40W_1",
+            "entity_id": "lighting_023",
+            "entity_name": "秘書室302 LightingFixture 023",
+            "point_id": "ac1c05d9-3ca2-42e8-9e32-631adb41df56",
+            "parent_id": "4cd25080-fdb8-47e1-98e9-80f7809a23be"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_ENV_MULTI_01_1",
+            "entity_id": "sensor_015",
+            "entity_name": "大会議室201 EnvironmentalSensor 015",
+            "point_id": "1829e394-77e8-41da-afcf-bde67a2e3323",
+            "parent_id": "0be68e48-f1da-4093-998d-001fd9907425"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_PackageAirConditioner_PAC_56GV_1",
+            "entity_id": "pac_008",
+            "entity_name": "大会議室201 PackageAirConditioner 008",
+            "point_id": "d49e32c2-4dba-4e3b-9749-f2a8e708b2dd",
+            "parent_id": "0be68e48-f1da-4093-998d-001fd9907425"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_ENV_MULTI_01_1",
+            "entity_id": "sensor_003",
+            "entity_name": "事務室102 EnvironmentalSensor 003",
+            "point_id": "c3d55d21-01ba-433c-bfff-f2243e3a23d9",
+            "parent_id": "b0ab2a16-0b3b-4a27-ae13-d544aadc0c56"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_40W_1",
+            "entity_id": "lighting_003",
+            "entity_name": "事務室102 LightingFixture 003",
+            "point_id": "995c6f56-60fa-413e-a065-1efcc5973a69",
+            "parent_id": "b0ab2a16-0b3b-4a27-ae13-d544aadc0c56"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_TEMP_ONLY_01_1",
+            "entity_id": "sensor_007",
+            "entity_name": "倉庫104 EnvironmentalSensor 007",
+            "point_id": "62b888a4-be82-48df-847f-5b358891bd32",
+            "parent_id": "19211ac8-f885-46b3-99dd-d238e20246b0"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_40W_1",
+            "entity_id": "lighting_005",
+            "entity_name": "事務室102 LightingFixture 005",
+            "point_id": "cb766d4d-0ac5-4e4f-ac36-1788e431037b",
+            "parent_id": "b0ab2a16-0b3b-4a27-ae13-d544aadc0c56"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_LightingFixture_LED_PNL_60W_1",
+            "entity_id": "lighting_011",
+            "entity_name": "大会議室201 LightingFixture 011",
+            "point_id": "de503bd4-e62f-4d79-bed0-c661df551b56",
+            "parent_id": "0be68e48-f1da-4093-998d-001fd9907425"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_EnvironmentalSensor_TEMP_ONLY_01_1",
+            "entity_id": "sensor_032",
+            "entity_name": "ラウンジ304 EnvironmentalSensor 032",
+            "point_id": "f2eb5199-ccd3-4794-af1d-89e51102e347",
+            "parent_id": "71c6e2d6-a89b-4ce7-9e63-503f0819f50a"
+        },
+        {
+            "component_type_id": "dtmi_sbco_equipment_PackageAirConditioner_PAC_28GV_1",
+            "entity_id": "pac_011",
+            "entity_name": "事務室203 PackageAirConditioner 011",
+            "point_id": "dc3dffab-1a6b-4c72-9606-2765c8c41ad0",
+            "parent_id": "9ee560ef-add6-4558-8900-4110a539c4f8"
+        }
+    ]
+}

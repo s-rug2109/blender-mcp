@@ -1,0 +1,705 @@
+{
+    "entitySummaries": [
+        {
+            "entityId": "sensor_028",
+            "entityName": "会議室303 EnvironmentalSensor 028",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/sensor_028",
+            "parentEntityId": "room_303",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": true,
+            "creationDateTime": "2026-01-12T20:25:16.731000+09:00",
+            "updateDateTime": "2026-01-12T20:35:56.449000+09:00"
+        },
+        {
+            "entityId": "pac_008_status",
+            "entityName": "大会議室201 エアコン2 運転状態",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/pac_008_status",
+            "parentEntityId": "pac_008",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:25:49.972000+09:00",
+            "updateDateTime": "2026-01-12T20:29:17.093000+09:00"
+        },
+        {
+            "entityId": "lighting_003",
+            "entityName": "事務室102 LightingFixture 003",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/lighting_003",
+            "parentEntityId": "room_102",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": true,
+            "creationDateTime": "2026-01-12T20:25:02.465000+09:00",
+            "updateDateTime": "2026-01-12T20:37:12.302000+09:00"
+        },
+        {
+            "entityId": "sensor_021",
+            "entityName": "応接室204 EnvironmentalSensor 021",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/sensor_021",
+            "parentEntityId": "room_204",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": true,
+            "creationDateTime": "2026-01-12T20:25:12.755000+09:00",
+            "updateDateTime": "2026-01-12T20:36:00.680000+09:00"
+        },
+        {
+            "entityId": "card_reader_exec_auth",
+            "entityName": "役員室 カードリーダー認証状態",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/card_reader_exec_auth",
+            "parentEntityId": "card_reader_exec",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:26:31.989000+09:00",
+            "updateDateTime": "2026-01-12T20:29:48.882000+09:00"
+        },
+        {
+            "entityId": "pac_004_setpoint_temp",
+            "entityName": "サーバー室105 エアコン1 設定温度",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/pac_004_setpoint_temp",
+            "parentEntityId": "pac_004",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:25:38.404000+09:00",
+            "updateDateTime": "2026-01-12T20:29:08.950000+09:00"
+        },
+        {
+            "entityId": "lighting_023_dimmer",
+            "entityName": "秘書室302 照明1 調光レベル",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/lighting_023_dimmer",
+            "parentEntityId": "lighting_023",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:26:18.006000+09:00",
+            "updateDateTime": "2026-01-12T20:29:38.149000+09:00"
+        },
+        {
+            "entityId": "lighting_006_dimmer",
+            "entityName": "受付103 照明1 調光レベル",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/lighting_006_dimmer",
+            "parentEntityId": "lighting_006",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:25:35.403000+09:00",
+            "updateDateTime": "2026-01-12T20:29:06.639000+09:00"
+        },
+        {
+            "entityId": "sensor_029_temp",
+            "entityName": "会議室303 温度センサー2 温度",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/sensor_029_temp",
+            "parentEntityId": "sensor_029",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:26:23.570000+09:00",
+            "updateDateTime": "2026-01-12T20:29:42.429000+09:00"
+        },
+        {
+            "entityId": "sensor_010_status",
+            "entityName": "サーバー室105 温度センサー3 状態",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/sensor_010_status",
+            "parentEntityId": "sensor_010",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:25:42.804000+09:00",
+            "updateDateTime": "2026-01-12T20:29:12.260000+09:00"
+        },
+        {
+            "entityId": "sensor_024_status",
+            "entityName": "資料室205 温度センサー2 状態",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/sensor_024_status",
+            "parentEntityId": "sensor_024",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:26:10.929000+09:00",
+            "updateDateTime": "2026-01-12T20:29:32.586000+09:00"
+        },
+        {
+            "entityId": "sensor_031_temp",
+            "entityName": "ラウンジ304 温度センサー2 温度",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/sensor_031_temp",
+            "parentEntityId": "sensor_031",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:26:26.566000+09:00",
+            "updateDateTime": "2026-01-12T20:29:44.706000+09:00"
+        },
+        {
+            "entityId": "sensor_026",
+            "entityName": "役員室301 EnvironmentalSensor 026",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/sensor_026",
+            "parentEntityId": "room_301",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": true,
+            "creationDateTime": "2026-01-12T20:25:14.941000+09:00",
+            "updateDateTime": "2026-01-12T20:36:29.793000+09:00"
+        },
+        {
+            "entityId": "lighting_016_status",
+            "entityName": "事務室203 照明2 点灯状態",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/lighting_016_status",
+            "parentEntityId": "lighting_016",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:26:03.568000+09:00",
+            "updateDateTime": "2026-01-12T20:29:26.978000+09:00"
+        },
+        {
+            "entityId": "pac_014_status",
+            "entityName": "秘書室302 エアコン1 運転状態",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/pac_014_status",
+            "parentEntityId": "pac_014",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:26:17.463000+09:00",
+            "updateDateTime": "2026-01-12T20:29:37.765000+09:00"
+        },
+        {
+            "entityId": "sensor_017_humidity",
+            "entityName": "事務室202 環境センサー1 湿度",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/sensor_017_humidity",
+            "parentEntityId": "sensor_017",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:25:59.891000+09:00",
+            "updateDateTime": "2026-01-12T20:29:24.085000+09:00"
+        },
+        {
+            "entityId": "pac_010_power",
+            "entityName": "事務室202 エアコン1 電源",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/pac_010_power",
+            "parentEntityId": "pac_010",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:25:56.817000+09:00",
+            "updateDateTime": "2026-01-12T20:29:21.873000+09:00"
+        },
+        {
+            "entityId": "room_103",
+            "entityName": "受付103",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/room_103",
+            "parentEntityId": "level_1F",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": true,
+            "creationDateTime": "2026-01-12T20:24:56.420000+09:00",
+            "updateDateTime": "2026-01-12T20:35:00.557000+09:00"
+        },
+        {
+            "entityId": "sensor_004_status",
+            "entityName": "事務室102 環境センサー2 状態",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/sensor_004_status",
+            "parentEntityId": "sensor_004",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:25:34.422000+09:00",
+            "updateDateTime": "2026-01-12T20:29:05.873000+09:00"
+        },
+        {
+            "entityId": "pac_001",
+            "entityName": "会議室101 PackageAirConditioner 001",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/pac_001",
+            "parentEntityId": "room_101",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": true,
+            "creationDateTime": "2026-01-12T20:25:00.877000+09:00",
+            "updateDateTime": "2026-01-12T20:37:53.928000+09:00"
+        },
+        {
+            "entityId": "pac_009_return_temp",
+            "entityName": "大会議室201 エアコン3 吸込温度",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/pac_009_return_temp",
+            "parentEntityId": "pac_009",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:25:51.103000+09:00",
+            "updateDateTime": "2026-01-12T20:29:17.869000+09:00"
+        },
+        {
+            "entityId": "pac_010",
+            "entityName": "事務室202 PackageAirConditioner 010",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/pac_010",
+            "parentEntityId": "room_202",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": true,
+            "creationDateTime": "2026-01-12T20:25:09.590000+09:00",
+            "updateDateTime": "2026-01-12T20:37:55.833000+09:00"
+        },
+        {
+            "entityId": "site_tokyo_001",
+            "entityName": "東京第1サイト",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/site_tokyo_001",
+            "parentEntityId": "$ROOT",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": true,
+            "creationDateTime": "2026-01-12T20:24:55.085000+09:00",
+            "updateDateTime": "2026-01-12T20:40:31.837000+09:00"
+        },
+        {
+            "entityId": "room_101",
+            "entityName": "会議室101",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/room_101",
+            "parentEntityId": "level_1F",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": true,
+            "creationDateTime": "2026-01-12T20:24:56.018000+09:00",
+            "updateDateTime": "2026-01-12T20:34:58.662000+09:00"
+        },
+        {
+            "entityId": "door_sensor_wh_status",
+            "entityName": "1F倉庫通用口 扉開閉状態",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/door_sensor_wh_status",
+            "parentEntityId": "door_sensor_wh",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:26:28.754000+09:00",
+            "updateDateTime": "2026-01-12T20:29:46.525000+09:00"
+        },
+        {
+            "entityId": "pac_002_setpoint_temp",
+            "entityName": "事務室102 エアコン1 設定温度",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/pac_002_setpoint_temp",
+            "parentEntityId": "pac_002",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:25:28.067000+09:00",
+            "updateDateTime": "2026-01-12T20:29:01.230000+09:00"
+        },
+        {
+            "entityId": "pac_002_return_temp",
+            "entityName": "事務室102 エアコン1 吸込温度",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/pac_002_return_temp",
+            "parentEntityId": "pac_002",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:25:28.334000+09:00",
+            "updateDateTime": "2026-01-12T20:29:01.434000+09:00"
+        },
+        {
+            "entityId": "lighting_021",
+            "entityName": "役員室301 LightingFixture 021",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/lighting_021",
+            "parentEntityId": "room_301",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": true,
+            "creationDateTime": "2026-01-12T20:25:14.301000+09:00",
+            "updateDateTime": "2026-01-12T20:36:47.418000+09:00"
+        },
+        {
+            "entityId": "pac_013",
+            "entityName": "役員室301 PackageAirConditioner 013",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/pac_013",
+            "parentEntityId": "room_301",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": true,
+            "creationDateTime": "2026-01-12T20:25:13.808000+09:00",
+            "updateDateTime": "2026-01-12T20:37:55.013000+09:00"
+        },
+        {
+            "entityId": "sensor_030_temp",
+            "entityName": "ラウンジ304 環境センサー1 温度",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/sensor_030_temp",
+            "parentEntityId": "sensor_030",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:26:25.477000+09:00",
+            "updateDateTime": "2026-01-12T20:29:43.950000+09:00"
+        },
+        {
+            "entityId": "pac_001_return_temp",
+            "entityName": "会議室101 エアコン1 吸込温度",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/pac_001_return_temp",
+            "parentEntityId": "pac_001",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:25:24.111000+09:00",
+            "updateDateTime": "2026-01-12T20:28:58.131000+09:00"
+        },
+        {
+            "entityId": "pac_012_power",
+            "entityName": "応接室204 エアコン1 電源",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/pac_012_power",
+            "parentEntityId": "pac_012",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:26:05.370000+09:00",
+            "updateDateTime": "2026-01-12T20:29:28.278000+09:00"
+        },
+        {
+            "entityId": "pac_004_status",
+            "entityName": "サーバー室105 エアコン1 運転状態",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/pac_004_status",
+            "parentEntityId": "pac_004",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:25:39.011000+09:00",
+            "updateDateTime": "2026-01-12T20:29:09.361000+09:00"
+        },
+        {
+            "entityId": "sensor_028_humidity",
+            "entityName": "会議室303 環境センサー1 湿度",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/sensor_028_humidity",
+            "parentEntityId": "sensor_028",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:26:22.772000+09:00",
+            "updateDateTime": "2026-01-12T20:29:41.883000+09:00"
+        },
+        {
+            "entityId": "sensor_001_temp",
+            "entityName": "会議室101 環境センサー1 温度",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/sensor_001_temp",
+            "parentEntityId": "sensor_001",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:25:26.056000+09:00",
+            "updateDateTime": "2026-01-12T20:28:59.680000+09:00"
+        },
+        {
+            "entityId": "sensor_003_temp",
+            "entityName": "事務室102 環境センサー1 温度",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/sensor_003_temp",
+            "parentEntityId": "sensor_003",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:25:32.376000+09:00",
+            "updateDateTime": "2026-01-12T20:29:04.552000+09:00"
+        },
+        {
+            "entityId": "pac_015_power",
+            "entityName": "会議室303 エアコン1 電源",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/pac_015_power",
+            "parentEntityId": "pac_015",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:26:19.572000+09:00",
+            "updateDateTime": "2026-01-12T20:29:39.336000+09:00"
+        },
+        {
+            "entityId": "sensor_020_temp",
+            "entityName": "事務室203 温度センサー2 温度",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/sensor_020_temp",
+            "parentEntityId": "sensor_020",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:26:04.912000+09:00",
+            "updateDateTime": "2026-01-12T20:29:27.895000+09:00"
+        },
+        {
+            "entityId": "pac_009_mode",
+            "entityName": "大会議室201 エアコン3 運転モード",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/pac_009_mode",
+            "parentEntityId": "pac_009",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:25:50.533000+09:00",
+            "updateDateTime": "2026-01-12T20:29:17.503000+09:00"
+        },
+        {
+            "entityId": "pac_003",
+            "entityName": "事務室102 PackageAirConditioner 003",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/pac_003",
+            "parentEntityId": "room_102",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": true,
+            "creationDateTime": "2026-01-12T20:25:02.238000+09:00",
+            "updateDateTime": "2026-01-12T20:37:56.399000+09:00"
+        },
+        {
+            "entityId": "sensor_001_humidity",
+            "entityName": "会議室101 環境センサー1 湿度",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/sensor_001_humidity",
+            "parentEntityId": "sensor_001",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:25:26.274000+09:00",
+            "updateDateTime": "2026-01-12T20:28:59.871000+09:00"
+        },
+        {
+            "entityId": "lighting_015_status",
+            "entityName": "事務室203 照明1 点灯状態",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/lighting_015_status",
+            "parentEntityId": "lighting_015",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:26:02.756000+09:00",
+            "updateDateTime": "2026-01-12T20:29:26.361000+09:00"
+        },
+        {
+            "entityId": "sensor_030",
+            "entityName": "ラウンジ304 EnvironmentalSensor 030",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/sensor_030",
+            "parentEntityId": "room_304",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": true,
+            "creationDateTime": "2026-01-12T20:25:17.998000+09:00",
+            "updateDateTime": "2026-01-12T20:36:00.149000+09:00"
+        },
+        {
+            "entityId": "room_201",
+            "entityName": "大会議室201",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/room_201",
+            "parentEntityId": "level_2F",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": true,
+            "creationDateTime": "2026-01-12T20:24:57.327000+09:00",
+            "updateDateTime": "2026-01-12T20:35:04.749000+09:00"
+        },
+        {
+            "entityId": "lighting_008_status",
+            "entityName": "サーバー室105 照明1 点灯状態",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/lighting_008_status",
+            "parentEntityId": "lighting_008",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:25:40.767000+09:00",
+            "updateDateTime": "2026-01-12T20:29:10.699000+09:00"
+        },
+        {
+            "entityId": "sensor_019_co2",
+            "entityName": "事務室203 環境センサー1 CO2濃度",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/sensor_019_co2",
+            "parentEntityId": "sensor_019",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:26:04.442000+09:00",
+            "updateDateTime": "2026-01-12T20:29:27.545000+09:00"
+        },
+        {
+            "entityId": "pac_012",
+            "entityName": "応接室204 PackageAirConditioner 012",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/pac_012",
+            "parentEntityId": "room_204",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": true,
+            "creationDateTime": "2026-01-12T20:25:12.064000+09:00",
+            "updateDateTime": "2026-01-12T20:37:54.470000+09:00"
+        },
+        {
+            "entityId": "pac_010_return_temp",
+            "entityName": "事務室202 エアコン1 吸込温度",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/pac_010_return_temp",
+            "parentEntityId": "pac_010",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": false,
+            "creationDateTime": "2026-01-12T20:25:57.572000+09:00",
+            "updateDateTime": "2026-01-12T20:29:22.415000+09:00"
+        },
+        {
+            "entityId": "lighting_018",
+            "entityName": "応接室204 LightingFixture 018",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/lighting_018",
+            "parentEntityId": "room_204",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": true,
+            "creationDateTime": "2026-01-12T20:25:12.547000+09:00",
+            "updateDateTime": "2026-01-12T20:36:47.079000+09:00"
+        },
+        {
+            "entityId": "sensor_011",
+            "entityName": "サーバー室105 EnvironmentalSensor 011",
+            "arn": "arn:aws:iottwinmaker:ap-northeast-1:513348750465:workspace/smart-building-data-model-auto-generat-twinmaker/entity/sensor_011",
+            "parentEntityId": "room_105",
+            "status": {
+                "state": "ACTIVE",
+                "error": {}
+            },
+            "description": "",
+            "hasChildEntities": true,
+            "creationDateTime": "2026-01-12T20:25:06.082000+09:00",
+            "updateDateTime": "2026-01-12T20:36:26.066000+09:00"
+        }
+    ],
+    "nextToken": "v1.local.Z3b9UzFppV5Mqy-Yfi5Di4QcaI0K7o5gwGp023drn8u18Z-liHKadPFCm29hqr_ED_40OBTdgOQgFJdYcIHdvPp6ZvZgVov1RwMUigkUgr9kRp2euIaa4FQ9CUUSQKh1UriAFp3IEemS0fYtt-pdGyTcAcCz2lDJeEn8Dj-YBZTI0zTRiQDKSnJFQ-bvGavxMRs-nF5q1qYpbibfWU0DmS1iqZsQPjPOptwIKyYzZMB8iA0ruJ8H1EB_YUgi8Ui6y_9RIpSdzDCow-OOY2Yw5uFIKtgYvkkted9ZHlK3QHveJWktrE6ndTBAUMJZBjGWaE-TDpzgTjR7h1VZ8kVUsw07apLjs5d1dmO7wyVdBX5MyrZU7SiNQ9wqJkw7oAVdh08-ma5Jzk8U5jUGlL3qDG4wnIE6FbbVRT3kMHyY5-rRuJpFxqUEk2cW62LUGu4e_d5pZM6_boMoB-6CeqdTwn0Rmm2hZlPi1DPm8xwgCLSCr0kFrjoDjKOHeRkdCJ0mAikjC4S5kRVTMfZoC3RtR1Wi1Gnf1x4KMhVOC2IlO3rDl9i2m-PsmgyCVRcFZ-VNUXI0oSW5nJMgM6lu07BZFazIq3SdEJx4R3J_cWft2h_gu9zsWPBd_NviBtVOp-_WfRAkD4LPZgk3Dg5zqrEIfTW85ICk-q6Ve4y9mqNHC-X7Arw64z_LdgYvOmbxJ-GAJYsZcdON117rVLOsYtGLkG6dUcPu7eKeSuwPxRsO-Vie9sZoIUF8HPd8xAyWU2691HQNERmaTmez4bq48g4y_aD6Gu2nUAcprrzFCUJWfmMOXPaIN_BQHA.eyJraWQiOiJBUUlEQUhnK29JY1RGWWNRRWpCa05Eb0hYVHRIVkcrd2NYcTJoLzRHbzV3M0Zyd3NtQUZUNC9IdDJPRnhFaXg4VWJPUTU0RGpBQUFBZmpCOEJna3Foa2lHOXcwQkJ3YWdiekJ0QWdFQU1HZ0dDU3FHU0liM0RRRUhBVEFlQmdsZ2hrZ0JaUU1FQVM0d0VRUU1pQyt2MFBraXZyOWNETGZqQWdFUWdEdUZ2YTdjSHR5d2VoTk9oTW5ncjk1MGR4aU9nbmFkbTBmT0lkS0QvQi9RNEdBc2IzN3BocHgrQzB4SWZWTkxValFidUNQR0pnWkhmQ0dYY2c9PSJ9"
+}

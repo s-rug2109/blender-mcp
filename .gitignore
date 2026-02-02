@@ -14,3 +14,22 @@ wheels/
 
 # Local config secrets
 src/blender_mcp/config.py
+
+# Blender files
+*.blend
+*.blend1
+
+# Temporary GLB files (keep only final output)
+building_model.glb
+building_model_complete.glb
+building_model_renamed.glb
+
+# IDE
+.vscode/
+.idea/
+
+# uv lock file (optional)
+# uv.lock
+
+# MCP settings
+cline_mcp_settings.json
